@@ -4,7 +4,8 @@ export FORCE_SOURCE_DATE = 1
 TEXSHELL ?= nix develop .\#manuscript --command
 LATEXMK ?= $(TEXSHELL) latexmk
 LATEXMK_FLAGS ?= -xelatex -interaction=nonstopmode -halt-on-error
-PYTHON ?= nix shell nixpkgs\#python3 -c python3
+# Python 3 and Singular from the flake pinned by flake.lock.
+PYTHON ?= nix develop .\#manuscript-cas --command python3
 SOURCE := chordal_conference_reconstruction.tex
 
 .PHONY: all check evidence manuscript warnings clean distclean
@@ -14,9 +15,11 @@ all: manuscript
 check: evidence manuscript warnings
 
 evidence:
-	$(PYTHON) verification/evidence/paper_ii_chordal_axis.py --check
+	$(PYTHON) verification/evidence/frame_determinants.py --check
+	$(PYTHON) verification/evidence/singular_members.py --check --singular
+	$(PYTHON) verification/evidence/pinardin_zhang_coordinates.py --check
 	$(PYTHON) verification/evidence/conference_node_completeness.py --check
-	$(PYTHON) verification/evidence/determinantal_presentation.py --check
+	$(PYTHON) verification/evidence/companion_placement.py --check
 	$(PYTHON) verification/generate_sparse_shadow_export.py --check verification/evidence/sparse_shadow_export.json
 
 manuscript: $(SOURCE)

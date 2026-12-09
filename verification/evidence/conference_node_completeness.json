@@ -625,14 +625,14 @@
     6
   ],
   "inputs": {
-    "paper_ii_chordal_axis.json": {
-      "bytes": 11079,
-      "sha256": "3dfa23bfc71bbe87fae1d51c7656a57dbf6cfcb86ac537b41120d2d76465afc1"
+    "companion_placement.json": {
+      "bytes": 11233,
+      "sha256": "f7cc5f016ee434eb981f2a11c9afaf65f9472da296c32d5327365bf2f8a2079d"
     }
   },
   "monomial_order": "degree-reverse-lexicographic",
   "reduction": "projective degree six, six distinct singular points, and a rank-four Hessian at each force the singular scheme of the conference cubic to be exactly those six reduced ordinary nodes over the algebraic closure of F_11",
-  "schema": "paper-v-conference-node-completeness-v1",
+  "schema": "chordal-conference-node-completeness-v2",
   "scope": "exact finite-field computation over F_11 only; it certifies no statement in characteristic zero and no statement about any other cubic in the pencil",
   "verdict": "EXACTLY_SIX_REDUCED_NODES"
 }

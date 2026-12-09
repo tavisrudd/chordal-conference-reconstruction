@@ -246,11 +246,11 @@
           },
           {
             "denominator": 1,
-            "numerator": 1
+            "numerator": -1
           },
           {
             "denominator": 1,
-            "numerator": 1
+            "numerator": -1
           },
           {
             "denominator": 1,
@@ -272,29 +272,29 @@
           },
           {
             "denominator": 1,
-            "numerator": -1
-          },
-          {
-            "denominator": 1,
-            "numerator": 1
-          },
-          {
-            "denominator": 1,
             "numerator": 1
           },
           {
             "denominator": 1,
             "numerator": -1
+          },
+          {
+            "denominator": 1,
+            "numerator": -1
+          },
+          {
+            "denominator": 1,
+            "numerator": 1
           }
         ],
         [
           {
             "denominator": 1,
-            "numerator": 1
+            "numerator": -1
           },
           {
             "denominator": 1,
-            "numerator": -1
+            "numerator": 1
           },
           {
             "denominator": 1,
@@ -302,11 +302,11 @@
           },
           {
             "denominator": 1,
-            "numerator": -1
+            "numerator": 1
           },
           {
             "denominator": 1,
-            "numerator": 1
+            "numerator": -1
           },
           {
             "denominator": 1,
@@ -316,15 +316,15 @@
         [
           {
             "denominator": 1,
-            "numerator": 1
-          },
-          {
-            "denominator": 1,
-            "numerator": 1
+            "numerator": -1
           },
           {
             "denominator": 1,
             "numerator": -1
+          },
+          {
+            "denominator": 1,
+            "numerator": 1
           },
           {
             "denominator": 1,
@@ -332,7 +332,7 @@
           },
           {
             "denominator": 1,
-            "numerator": -1
+            "numerator": 1
           },
           {
             "denominator": 1,
@@ -346,15 +346,15 @@
           },
           {
             "denominator": 1,
-            "numerator": 1
-          },
-          {
-            "denominator": 1,
-            "numerator": 1
+            "numerator": -1
           },
           {
             "denominator": 1,
             "numerator": -1
+          },
+          {
+            "denominator": 1,
+            "numerator": 1
           },
           {
             "denominator": 1,
@@ -362,7 +362,7 @@
           },
           {
             "denominator": 1,
-            "numerator": -1
+            "numerator": 1
           }
         ],
         [
@@ -372,10 +372,6 @@
           },
           {
             "denominator": 1,
-            "numerator": -1
-          },
-          {
-            "denominator": 1,
             "numerator": 1
           },
           {
@@ -384,7 +380,11 @@
           },
           {
             "denominator": 1,
-            "numerator": -1
+            "numerator": 1
+          },
+          {
+            "denominator": 1,
+            "numerator": 1
           },
           {
             "denominator": 1,
@@ -413,7 +413,7 @@
         5,
         2
       ],
-      "recovered_carrier": "singular quartic, twelve points, six axes, and conference switching class",
+      "recovered_carrier": "six nodes, icosahedral group, pencil, and chordal pair",
       "retained_residue": {
         "action": "color_preserving_permutations",
         "relations": [
@@ -426,14 +426,6 @@
               ],
               [
                 0,
-                2
-              ],
-              [
-                0,
-                3
-              ],
-              [
-                0,
                 4
               ],
               [
@@ -442,15 +434,15 @@
               ],
               [
                 1,
-                3
+                2
               ],
               [
                 1,
-                4
+                5
               ],
               [
                 2,
-                4
+                3
               ],
               [
                 2,
@@ -458,6 +450,14 @@
               ],
               [
                 3,
+                4
+              ],
+              [
+                3,
+                5
+              ],
+              [
+                4,
                 5
               ]
             ],
@@ -467,24 +467,24 @@
             "directed": false,
             "edges": [
               [
-                1,
+                0,
                 2
               ],
               [
-                1,
-                5
-              ],
-              [
-                2,
+                0,
                 3
               ],
               [
-                3,
+                1,
+                3
+              ],
+              [
+                1,
                 4
               ],
               [
-                4,
-                5
+                2,
+                4
               ]
             ],
             "name": "conference_negative"
@@ -527,8 +527,8 @@
       "source": {
         "artifact": "verification/evidence/conference_node_completeness.json",
         "paper": "V",
-        "sha256": "2d3621207f01f0243d50b0a22d24d13add9f1e56c6a7a08129fb23f5376bcf4e",
-        "theorem": "carrier recovery and exact marked return"
+        "sha256": "b616965c392181bc32b3c41e232a28ee7817c809740447a1511996f0218127de",
+        "theorem": "golden frame determinants and reconstruction from the cubics"
       },
       "verification_field": {
         "characteristic": 11,

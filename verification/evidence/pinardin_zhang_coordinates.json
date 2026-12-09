@@ -1,0 +1,35 @@
+{
+  "bijections_conjugating_onto_PSL2_5": 120,
+  "chordal_members_satisfy_5b2_eq_9a2": true,
+  "f1_f2_invariant": true,
+  "f1_minus_f2_equals_c_S": 60,
+  "f1_minus_f2_equals_minus_c_S": 60,
+  "five_cusp_member_satisfies_a2_plus_3b2_eq_0": true,
+  "generators_as_permutations_of_x1_to_x6": [
+    [
+      3,
+      0,
+      4,
+      1,
+      5,
+      2
+    ],
+    [
+      3,
+      5,
+      0,
+      2,
+      1,
+      4
+    ]
+  ],
+  "generators_permute_coordinates": true,
+  "group_order": 60,
+  "group_transitive": true,
+  "natural_labelling": "x1..x5 -> 0..4, x6 -> inf",
+  "natural_labelling_sign": -1,
+  "quadric_is_half_sum_of_squares": true,
+  "schema": "chordal-conference-pinardin-zhang-coordinates-v1",
+  "segre_equals_minus_3_f1_plus_f2": true,
+  "source": "Pinardin-Zhang arXiv:2508.11496v1, (1.2), (1.3), (6.3), (6.4), Section 7"
+}

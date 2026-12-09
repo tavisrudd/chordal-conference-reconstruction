@@ -12,7 +12,7 @@
 //   chordal dim/deg:  1 / 4   (projective; the rational normal quartic)
 //
 // The cubic coefficient lists are the tracked conference_triangle_cubic and
-// projected_sheet_cubic of verification/evidence/paper_ii_chordal_axis.json,
+// projected_sheet_cubic of verification/evidence/companion_placement.json,
 // expanded in the monomial basis x(0..4) of BASIS.
 
 LIB "primdec.lib";

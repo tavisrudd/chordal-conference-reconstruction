@@ -1,81 +1,140 @@
 # Verification
 
-The manuscript's proofs are human, with three inputs that are not proved in
-the text: the coefficient vector of the companion source tensor (the output of
-the first checker below), the gradient and Hessian evaluations at the six
-frame points (imported from the companion *Reconstructing the Clebsch Code
-from Its Deep-Hole Syndrome Locus*), and the exactness of the node count (the
-delegated degree computation of the second checker).
+Every statement in the numbered sections of the manuscript is proved in the
+text, apart from cited classical facts and the proposition on the singular
+members of the pencil in characteristic zero, which rests on the computations
+of evidence/singular_members.py. The other programs replay finite statements
+that the manuscript proves, identify the coordinates of Pinardin and Zhang
+with the model of the manuscript, cross-check one statement by a different
+method, and support the placement paragraph of the series coda.
 
 From the paper directory (the root of the standalone repository), run
 
     make check
 
-It runs the four evidence programs (the `evidence` target), then lints and
-builds the manuscript, and fails on any LaTeX warning. The evidence programs
-use exact arithmetic over 𝔽₁₁ and only the Python standard library. Their
-accepted terminal lines are, in order:
+It runs the six programs of the `evidence` target, then lints and builds the
+manuscript, and fails on any LaTeX warning. The Makefile takes Python and
+Singular from the `manuscript-cas` shell of the paper's flake, pinned by
+flake.lock: Python 3.14.6 and Singular 4.4.1. The programs use exact
+arithmetic and only the Python standard library; Singular runs only the
+script evidence/singular_members.sing. The evidence target takes about one
+minute on one core, most of it the modular resultant. The accepted terminal
+lines are, in order:
 
-    CHECK OK (NO_MATCH)
+    CHECK OK (FRAME_DETERMINANTS_REPLAYED)
+    CHECK OK (SINGULAR_MEMBERS_REPLAYED)
+    CHECK OK (PINARDIN_ZHANG_COORDINATES_REPLAYED)
     CHECK OK (EXACTLY_SIX_REDUCED_NODES)
-    CHECK OK (DETERMINANTAL_PRESENTATION_CONFIRMED)
-    Paper V sparse-shadow export: PASS
+    CHECK OK (PLACEMENT_REPLAYED)
+    sparse-shadow export: PASS
 
-Here NO_MATCH records that no A₅-invariant conference triangle cubic lies on
-the chordal line; it is not a failed check.
+Each program has a `--check` mode, which recomputes its certificate and
+compares it byte for byte with the adjacent JSON file, and a `--write` mode.
+verification/sparse_shadow_export.sha256 lists the SHA-256 hashes of the
+programs and certificates.
 
-The first checker, evidence/paper_ii_chordal_axis.py, replays the
-finite-field linear algebra of the one source-dependent normalization:
+## evidence/frame_determinants.py
 
-- the five-isotypic projection of the source tensor of the companion paper *Quadratic Trade Rigidity and Cubic Orientation in Conic Matching Quotients*;
-- the outer-twisted projectivity and chordal Hankel equation;
-- the invariant cubic pencil and normalized outer action; and
-- both forward/reverse tensor identities.
+Model: Ω = ℙ¹(𝔽₅), G = PSL₂(5), N = PGL₂(5), S the Paley conference matrix.
+Arithmetic is over ℚ, over ℚ(√5) as pairs of fractions, and over prime fields.
+It replays:
 
-It rebuilds the matching quotient by running the companion's matching-module
-code, which is stored with the data files it reads under evidence/frozen/; the
-adjacent JSON file records the size and SHA-256 hash of every file there. The
-coefficient vector is therefore a trusted execution of that code. The
-G-invariance of the printed vector and the identity U(h_M) = 8H can be checked
-from the printed data alone. The program is replay evidence, not a premise of
-the classification: the manuscript proves the Hankel Jacobian saturation, the
-special orbit and stabilizer quotient, the exact marking fibres, the uniform
-root–weight saturation theorem, the nonsplit extension, and the Frobenius
-identification without invoking it.
+- the two G-orbits on triples, their exchange by N ∖ G, the twelve conference
+  two-graphs on six points, and the stabilizers G and N (Lemma on the invariant
+  conference pair);
+- the rank two of the Reynolds projector on cubic forms, over ℚ and over 𝔽ₚ
+  for p = 7, 11, 13, 17, 19, and the action of an outer permutation on s and c;
+- the principal minors (5 ± √5 σ)/100 of the golden idempotent, the Gram matrix
+  I/5 + J/20 of the tensors v ⊗ v, the identity Σ det(P_T) x_T = (5s + 3√5·c)/300
+  on A for both signs of √5, and the cross-frame minors κ_T = b·σ_T;
+- (S°)² = 5I − J for every deleted-point minor of S (the node Hessian);
+- the quartic and sextic identities for Σ w⁴ and Σ w⁶ on each eigenspace;
+- over 𝔽₇, 𝔽₁₁ and 𝔽₁₃: the rational singular points of s (ten, Hessian rank
+  four), of c (the six frame points, Hessian rank four), of the chordal members
+  when √5 is rational (p + 1 points, equal to the coordinatewise squares of the
+  isotropic vectors of the eigenspace, of which those with a zero coordinate
+  are exactly the points on s = 0 and on c = 0), and of c ± √−3·s when √−3 is
+  rational (five points, Hessian rank three);
+- over 𝔽₁₁: the rational singular points of every member s + t·c, and the
+  rank-at-most-one locus of the cross frame (the six frame points);
+- the aligned four-set identity for every two-graph on four to seven points
+  and for forty pseudorandom Seidel matrices of each order from eight to
+  twelve, generated by a fixed linear congruential sequence;
+- for conference matrices of orders 6, 10, 14, 18 and 30: S² = (n − 1)I, the
+  common parity of the row counts of negative entries, and the stability of
+  D_n and of its dual under (I + S)/2;
+- for n = 6, by enumeration of the sixty-four elements of M = D₆^∨/2D₆^∨: the
+  signed lifts commute with S, M has no nonzero fixed vector, the commutator
+  submodule is the sixteen-element image of D₆, the operator satisfies
+  x² + x + 1, and an outer permutation conjugates it to its sum with 1.
 
-The second checker, evidence/conference_node_completeness.py, performs the
-delegated step of the node count. The manuscript shows that the six frame
-points are ordinary nodes of the conference cubic. The checker computes the
-Gröbner dimension and degree of the conference Jacobian ideal over 𝔽₁₁ and
-finds a zero-dimensional singular scheme of degree six, with a rank-four
-Hessian at each of the six 𝔽₁₁-rational singular points. That degree six
-against six multiplicity-one points forces exactness, also after base change
-to the algebraic closure of 𝔽₁₁, is the human part of the argument; only the
-dimension-and-degree step is delegated. The same computation on the chordal
-sheet cubic returns Hilbert polynomial 4d + 1, leaving no room for an
-isolated point beside the rational normal quartic. The checker rebuilds the
-conference cubic from a pentagon-normalized conference matrix rather than
-reusing the first program's projection route, and computes the Hilbert
-function twice: once from the initial-ideal staircase and once by linear
-algebra on the graded pieces of the Jacobian ideal, with no Gröbner input.
-evidence/conference_node_completeness.sing is an independent
-computer-algebra replay of the same two ideals; it needs Singular and is
-therefore not invoked by make check.
+The prime-field censuses see rational points only. They illustrate the
+theorems and do not prove them.
 
-The third checker, evidence/determinantal_presentation.py, computes over 𝔽₁₁
-a determinantal presentation of the conference cubic: the determinant of the
-three-by-three matrix of linear forms M(x) = Σᵢ xᵢ ℓᵢ ⊗ mᵢ assembled from the
-coordinate functionals on the two eigenspaces of the conference matrix. It
-confirms the eigenspace splitting, the maximum-distance-separable property of
-both eigenspaces, the relation Σᵢ ℓᵢ ⊗ mᵢ = 0, that det M is a nonzero multiple of c_B in the
-basis it fixes, and, by enumeration of the 𝔽₁₁-points, that the
-rank-at-most-one locus of M is the six frame points. The manuscript does not
-use this presentation; the program is a cross-check of the node count over
-𝔽₁₁ and certifies no statement of the manuscript.
+## evidence/singular_members.py
 
-The fourth program, generate_sparse_shadow_export.py, rebuilds the
-machine-readable summary evidence/sparse_shadow_export.json from the three
-certificates and checks that it matches the committed file.
+Carries the proposition on singular members in characteristic zero. Model:
+the Paley model, coordinates y_i = x_i (i = 0, …, 4) on A, member s + t·c.
 
-evidence/icosahedral_stabilizer_tower.py and its adjacent JSON file are not
-invoked by make check and certify no claim in this manuscript.
+- Gröbner bases over ℚ (trusted execution of Singular 4.4.1). The program
+  writes evidence/singular_members.sing and, with `--check`, verifies that the
+  committed script is byte-identical to the generated one; with `--singular`
+  it reruns Singular and compares the parsed output with the certificate. The
+  Jacobian ideal of s + t·c in ℚ[y₀, …, y₄, t] is saturated at (y₀, …, y₄)
+  and the y are eliminated: the eliminant is 15t⁵ − 22t³ − 9t =
+  t(3t² + 1)(5t² − 9). The saturated Jacobian ideals of s, c, s + a·c
+  (3a² + 1 = 0, over ℚ(a)) and s + b·c (5b² − 9 = 0) have affine dimension
+  1, 1, 1, 2 and degree 10, 6, 10, 4; their radicals have degree 10, 6, 5, 4.
+  Python's standard library has no Gröbner bases, and a sympy lex basis on
+  one affine chart did not finish in ten minutes, hence Singular.
+- Resultant (standard library, exact arithmetic modulo p = 2³¹ − 1 and
+  p = 10⁹ + 7). After the integral change of coordinates x = Bz recorded in
+  the certificate, the Macaulay matrix of the five partials in degree 6
+  (210 rows) and its extraneous minor (130 rows) are evaluated at integer
+  points t; the quotient is interpolated at 81 points and checked at nine
+  more. For both primes it has degree 74 and equals a nonzero constant times
+  t¹⁰(3t² + 1)¹⁰(5t² − 9)²². Given the root set from the first part this
+  determines the resultant over ℚ up to a constant, with order 80 − 74 = 6
+  at t = ∞.
+
+## evidence/pinardin_zhang_coordinates.py
+
+Exact rational arithmetic. In the coordinates x₁, …, x₅ of Pinardin and Zhang
+(arXiv:2508.11496v1), with x₆ = −(x₁ + ⋯ + x₅): the two maps of their (1.3)
+permute x₁, …, x₆ and generate a transitive group of order 60; their
+quadric (1.2) is ½ Σ x_i²; their cubics f₁, f₂ of (6.3) are invariant and
+s = −3(f₁ + f₂); of the 720 labellings of x₁, …, x₆ by ℙ¹(𝔽₅), 120 carry
+their group onto PSL₂(5), sixty give f₁ − f₂ = c and sixty give
+f₁ − f₂ = −c, and the natural labelling x_{i+1} ↦ i, x₆ ↦ ∞ gives
+f₁ − f₂ = −c; their chordal members (6.4) satisfy 5b² = 9a² and their
+5A₂-member (8 − 3ζ₆)f₁ + 7f₂ satisfies a² + 3b² = 0 in the basis (s, c).
+
+## evidence/conference_node_completeness.py
+
+A cross-check, over 𝔽₁₁ and by a different method, of the proposition that
+the singular points of the conference cubic are exactly the six frame points.
+It computes the Gröbner dimension and degree of the Jacobian ideal of the
+conference cubic and finds a zero-dimensional scheme of degree six, with a
+rank-four Hessian at each of the six rational singular points; the Hilbert
+function is computed twice, from the initial-ideal staircase and by linear
+algebra on the graded pieces. The same computation on a chordal cubic returns
+Hilbert polynomial 4d + 1. evidence/conference_node_completeness.sing repeats
+the computation in Singular; it is not invoked by make check. No proof in the
+manuscript uses this program.
+
+## evidence/companion_placement.py
+
+Supports only the paragraph "Placement of the matching-quotient cubic" of the
+series coda. It runs the matching-module code of the companion paper
+*Quadratic Trade Rigidity and Cubic Orientation in Conic Matching Quotients*,
+which is stored with the data files it reads under evidence/frozen/; the
+certificate records the size and SHA-256 hash of every file there. It projects
+the companion's signed cubic moment to the five-dimensional constituent,
+transports it to the augmentation module of the six matching pairs, and finds
+it equal to a multiple of 2s + 7c over 𝔽₁₁, where 5·7² = 9·2². The result is a
+trusted execution of the stored code.
+
+## generate_sparse_shadow_export.py
+
+Rebuilds the machine-readable summary evidence/sparse_shadow_export.json from
+the three certificates and checks that it matches the committed file.

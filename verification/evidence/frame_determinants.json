@@ -1,0 +1,282 @@
+{
+  "aligned_four_set_identity": {
+    "10": {
+      "pseudorandom_seidel_matrices_checked": 40
+    },
+    "11": {
+      "pseudorandom_seidel_matrices_checked": 40
+    },
+    "12": {
+      "pseudorandom_seidel_matrices_checked": 40
+    },
+    "4": {
+      "two_graphs_checked": 8
+    },
+    "5": {
+      "two_graphs_checked": 64
+    },
+    "6": {
+      "two_graphs_checked": 1024,
+      "without_aligned_four_set": 12
+    },
+    "7": {
+      "two_graphs_checked": 32768
+    },
+    "8": {
+      "pseudorandom_seidel_matrices_checked": 40
+    },
+    "9": {
+      "pseudorandom_seidel_matrices_checked": 40
+    }
+  },
+  "binary_module": {
+    "commutator_submodule_size": 16,
+    "fixed_vectors": 1,
+    "outer_conjugation": "phi -> phi + 1 on the heart",
+    "phi_satisfies": "x^2 + x + 1"
+  },
+  "conference_matrix": [
+    [
+      0,
+      1,
+      -1,
+      -1,
+      1,
+      1
+    ],
+    [
+      1,
+      0,
+      1,
+      -1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      1,
+      0,
+      1,
+      -1,
+      1
+    ],
+    [
+      -1,
+      -1,
+      1,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      -1,
+      -1,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "cross_frame": {
+    "cross_frame_minor_products": "kappa_T = b * sigma_T with b nonzero, all twenty triples"
+  },
+  "frame_determinant": {
+    "r=+1*sqrt5": "sum_T det(P_T) x_T = (5 s + 3 r c)/300 on A",
+    "r=-1*sqrt5": "sum_T det(P_T) x_T = (5 s + 3 r c)/300 on A"
+  },
+  "lattices": [
+    {
+      "m": 1,
+      "mod_two_algebra": "F_4",
+      "order": 6
+    },
+    {
+      "m": 2,
+      "mod_two_algebra": "F_2 x F_2",
+      "order": 10
+    },
+    {
+      "m": 3,
+      "mod_two_algebra": "F_4",
+      "order": 14
+    },
+    {
+      "m": 4,
+      "mod_two_algebra": "F_2 x F_2",
+      "order": 18
+    },
+    {
+      "m": 7,
+      "mod_two_algebra": "F_4",
+      "order": 30
+    }
+  ],
+  "matrix_square_is_five_identity": true,
+  "member_census_f11": {
+    "0": 10,
+    "2": 12,
+    "9": 12
+  },
+  "model": {
+    "conference_matrix": [
+      [
+        0,
+        1,
+        -1,
+        -1,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        1,
+        0,
+        1,
+        -1,
+        1
+      ],
+      [
+        -1,
+        -1,
+        1,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        -1,
+        -1,
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    ],
+    "group_orders": [
+      60,
+      120
+    ],
+    "matrix_square_is_five_identity": true,
+    "triple_orbit_sizes": [
+      10,
+      10
+    ]
+  },
+  "node_hessian": {
+    "deleted_point_minor": "S'^2 = 5I - J at every point"
+  },
+  "pencil": {
+    "invariant_cubic_dimension_by_characteristic": {
+      "0": 2,
+      "11": 2,
+      "13": 2,
+      "17": 2,
+      "19": 2,
+      "7": 2
+    }
+  },
+  "prime_field_census": {
+    "11": {
+      "base_points_on_singular_quartic": [
+        12,
+        12
+      ],
+      "chordal_singular_points": [
+        12,
+        12
+      ],
+      "conference_singular_points": 6,
+      "members_c_plus_sqrt_minus_3_s": [],
+      "segre_singular_points": 10,
+      "sqrt5": [
+        4,
+        7
+      ],
+      "sqrt_minus_3": []
+    },
+    "13": {
+      "chordal_singular_points": [],
+      "conference_singular_points": 6,
+      "members_c_plus_sqrt_minus_3_s": [
+        [
+          5,
+          [
+            3
+          ]
+        ],
+        [
+          5,
+          [
+            3
+          ]
+        ]
+      ],
+      "segre_singular_points": 10,
+      "sqrt5": [],
+      "sqrt_minus_3": [
+        6,
+        7
+      ]
+    },
+    "7": {
+      "chordal_singular_points": [],
+      "conference_singular_points": 6,
+      "members_c_plus_sqrt_minus_3_s": [
+        [
+          5,
+          [
+            3
+          ]
+        ],
+        [
+          5,
+          [
+            3
+          ]
+        ]
+      ],
+      "segre_singular_points": 10,
+      "sqrt5": [],
+      "sqrt_minus_3": [
+        2,
+        5
+      ]
+    }
+  },
+  "rank_at_most_one_locus_size": 6,
+  "schema": "chordal-conference-frame-determinants-v1",
+  "scope": "replay of statements proved in the manuscript; prime-field censuses are illustrations",
+  "sextic_identity": {
+    "r=+1*sqrt5": "sextic and quartic identities hold",
+    "r=-1*sqrt5": "sextic and quartic identities hold"
+  },
+  "two_graphs": {
+    "conference_two_graphs_on_six_points": 12,
+    "stabilizer_order": 60,
+    "stabilizer_up_to_sign_order": 120
+  }
+}

@@ -1,15 +1,15 @@
 #!/usr/bin/env python3
-"""Exact mod-11 completeness certificate for the conference node count.
+"""Exact mod-11 cross-check of the conference node count.
 
-Proposition (Nodes persist in characteristic eleven) proves structurally that the
-six points p_a = [1 - 6 e_a] are ordinary nodes of the conference triangle cubic
-c_B over the algebraic closure of F_11.  This program certifies the complementary
-statement that there is nothing else: the singular subscheme of {c_B = 0} in
-P(A_0) = P^4 over F_11 is finite of degree six, so the six reduced nodes exhaust
-it after every base change.
+The manuscript proves, in every characteristic other than 2, 3 and 5, that the
+singular points of the conference cubic are exactly the six ordinary nodes
+p_w = [1 - 6 e_w].  This program is a scheme-theoretic cross-check over F_11
+by a different method; no proof in the manuscript uses it.  It computes that
+the singular subscheme of the conference cubic in P^4 over F_11 is finite of
+degree six.
 
-The delegated step is a Groebner dimension-and-degree computation.  The reduction
-that consumes it is human:
+The computed step is a Groebner dimension-and-degree computation.  The reduction
+that consumes it is:
 
     projective degree 6, six distinct singular points, and a rank-four Hessian at
     each (hence local multiplicity one) force the singular scheme to be exactly
@@ -21,7 +21,7 @@ rational normal quartic curve, which carries no isolated point.
 
 Everything is exact arithmetic over F_11 in the Python standard library.  The
 conference and chordal cubics are read from the tracked certificate of
-paper_ii_chordal_axis.py, and the conference cubic is additionally rebuilt here
+companion_placement.py, and the conference cubic is additionally rebuilt here
 from a pentagon-normalized order-six conference matrix, independently of that
 program's projection route.
 
@@ -40,9 +40,9 @@ from pathlib import Path
 
 
 HERE = Path(__file__).resolve().parent
-AXIS_CERTIFICATE = HERE / "paper_ii_chordal_axis.json"
+AXIS_CERTIFICATE = HERE / "companion_placement.json"
 OUTPUT = HERE / "conference_node_completeness.json"
-SCHEMA = "paper-v-conference-node-completeness-v1"
+SCHEMA = "chordal-conference-node-completeness-v2"
 P = 11
 N = 5
 BASIS = list(itertools.combinations_with_replacement(range(N), 3))

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate the paper-owned sparse-shadow export for Paper V."""
+"""Generate the sparse-shadow export of this paper from its evidence certificates."""
 
 from __future__ import annotations
 
@@ -14,8 +14,8 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 EVIDENCE = HERE / "evidence"
 NODE_PATH = EVIDENCE / "conference_node_completeness.json"
-DET_PATH = EVIDENCE / "determinantal_presentation.json"
-AXIS_PATH = EVIDENCE / "paper_ii_chordal_axis.json"
+DET_PATH = EVIDENCE / "frame_determinants.json"
+AXIS_PATH = EVIDENCE / "companion_placement.json"
 REQUIRED_EXPORT = "verification/evidence/sparse_shadow_export.json"
 
 
@@ -100,7 +100,7 @@ def compute() -> dict[str, object]:
                 },
                 "source": {
                     "paper": "V",
-                    "theorem": "carrier recovery and exact marked return",
+                    "theorem": "golden frame determinants and reconstruction from the cubics",
                     "artifact": "verification/evidence/conference_node_completeness.json",
                     "sha256": hashlib.sha256(NODE_PATH.read_bytes()).hexdigest(),
                 },
@@ -134,7 +134,7 @@ def compute() -> dict[str, object]:
                 "chordal_singular_points": nodes["chordal_control"]["f11_singular_points"],
                 "conference_cubic": nodes["conference"]["cubic"],
                 "chordal_cubic": nodes["chordal_control"]["cubic"],
-                "recovered_carrier": "singular quartic, twelve points, six axes, and conference switching class",
+                "recovered_carrier": "six nodes, icosahedral group, pencil, and chordal pair",
                 "ambiguity": {"kind": "orientation_c2"},
                 "odd_calibration": {
                     "name": "selected_chordal_line",
@@ -162,7 +162,7 @@ def main() -> None:
         args.write.write_text(content, encoding="utf-8")
     else:
         assert args.check.read_text(encoding="utf-8") == content
-        print("Paper V sparse-shadow export: PASS")
+        print("sparse-shadow export: PASS")
 
 
 if __name__ == "__main__":
