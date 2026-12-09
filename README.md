@@ -1,60 +1,50 @@
-# Chordal and Conference Cubics: Reconstruction and a Residual \(C_2\)-Torsor
+# Chordal and Conference Cubics: Reconstruction and a Residual C₂-Torsor
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21895530-blue.svg)](https://doi.org/10.5281/zenodo.21895530) · Originally published 2026-08-12 ([10.5281/zenodo.21895531](https://doi.org/10.5281/zenodo.21895531))
 
-[Read the paper (PDF).](chordal_conference_reconstruction.pdf)
+Tavis Rudd · December 2026
 
-Two geometrically inequivalent cubic shadows occur on the same
-five-dimensional metric \(A_5\)-carrier: a chordal cubic and a conference
-cubic. This paper asks whether they nevertheless retain equivalent source
-information. It proves that they do after one chordal line is selected, and
-computes the exact \(C_2\)-ambiguity left when that selection is forgotten.
+[Manuscript (PDF)](chordal_conference_reconstruction.pdf) · [TeX source](chordal_conference_reconstruction.tex) · [Verification guide](verification/README.md)
 
-The chordal cubic is singular along a rational normal quartic. Its twelve
-\(\mathbf F_{11}\)-points form \(A_5/C_5\); the stabilizer quotient recovers
-the original six-axis carrier \(A_5/D_{10}\). The normalized outer action
-then gives an exact chosen-sign round trip between a selected chordal line and
-the conference line. Without the selected line this is a residual double
-cover, not an equivalence.
+**We prove that the conference cubic and the two chordal cubics of the A₅-invariant cubic pencil over 𝔽₁₁ recover the same marked six-axis carrier, although over the algebraic closure the conference cubic is projectively isomorphic to neither.**
 
-The recovered six-set also distinguishes the rank-five augmentation lattice
-from the rank-six \(D\)-type weight lattice while identifying their common
-binary heart. A uniform conference-saturation theorem explains the
-split/inert mod-eight residue dichotomy. In order six the normalized conference
-operator produces the unique nonsplit \(\mathbf F_4A_5\)-extension, and
-global negation \(B\mapsto-B\) becomes Frobenius. Thus the
-global-negation torsor of opposite conference switching classes—not the
-distinct residual chordal-line torsor—is the Frobenius torsor.
+Here V is the five-dimensional augmentation module of $`\mathbb F_{11}^{\Omega}`$, where Ω is the set of six Sylow-5 subgroups of A₅. The conference cubic in ℙ(V) has six isolated nodes; each chordal cubic is singular along a rational normal quartic. Once a chordal line L of the pencil is selected, the outer involution gives mutually inverse reconstruction functors between normalized chordal generators and chosen-sign conference generators over every neutral scalar extension of 𝔽₁₁. Forgetting L is a free quotient that fixes the conference generator: a residual C₂-torsor, distinct from the global-negation torsor {[B], [−B]}.
 
-This paper belongs to the *Clebsch: Rigidity from Sparse Shadows* series.
-*Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus*,
-*Quadratic Trade Rigidity and Cubic Orientation in Conic Matching Quotients*,
-and *The Clebsch Cubic: Hitchin's Icosahedral Double Cover and
-Conference-Matrix Rigidity* supply concrete sources realizing the two cubic shadows.
-*Reconstructing \(\operatorname{PG}(2,13)\), its conic, and polarity from the
-minimum words of a binary conic code* is an independent minimum-word reconstruction branch whose
-residual marking follows the same Frobenius-orbit principle.
+We also prove that a two-graph on six points has no four-set of constant triple sign exactly when its Seidel matrix satisfies S² = 5I. Finally, for a normalized symmetric conference matrix B of order n ≡ 2 (mod 4), the least (I + B)/2-stable lattice containing ℤⁿ is the dual lattice $`D_n^{\vee}`$, whose mod-two algebra is 𝔽₄ for n ≡ 6 (mod 8) and split for n ≡ 2 (mod 8); at n = 6 global negation acts on the binary heart by Frobenius.
 
-## Building and checking
+## Method
 
-The manuscript is chordal_conference_reconstruction.tex. From this directory:
+The twelve 𝔽₁₁-points of the singular quartic form the coset space A₅/C₅, and the stabilizer quotient A₅/C₅ → A₅/D₁₀ = Ω returns the six axes. The normalized outer action then carries a selected chordal line to the conference line and back. The six-point criterion is the identity 16·|A(Δ)| = Σ m(xy)², where A(Δ) is the family of constant-sign four-sets and m(xy) the pair defects. The lattice theorem comes from a forced half-vector and the quadratic equation satisfied by (I + B)/2; at n = 6 the mod-two reduction is the unique nonsplit extension of the trivial line by the natural 𝔽₄A₅-module, and B ↦ −B acts on it by Frobenius.
 
-    make check
+In characteristic zero the six-axis operator, its two golden eigenspaces and their exchange by B ↦ −B go back to Rauschning and Slodowy (2002). This paper adds the reconstruction over 𝔽₁₁, the uniform saturation theorem and its mod-eight split, and the identification of the two torsors.
 
-This replays the exact evidence program, builds the PDF, and fails on any
-LaTeX warning. The checker uses only the Python standard library; the PDF
-build uses a Nix-pinned TeX environment.
+Companion papers supply concrete sources for the two cubic shadows: *Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus*, *Quadratic Trade Rigidity and Cubic Orientation in Conic Matching Quotients*, and *The Clebsch Cubic: Hitchin's Icosahedral Double Cover and Conference-Matrix Rigidity*.
 
-## Verification surface
+## Verification
 
-The proof is human and structural. The program under
-verification/evidence/ independently replays only the Paper-II normalization
-leaf: the finite-field tensor placement and its forward/reverse identities.
-The singular-locus, stabilizer, groupoid, lattice-saturation, extension, and
-Frobenius arguments are printed in the paper and do not depend on the
-program. See verification/README.md for the trust boundary. The adjacent
-icosahedral-tower files are exploratory evidence for a separately gated
-successor theorem and are not used by the manuscript check.
+| Claim                                                                         | Status                                                                              | How to check |
+|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|--------------|
+| Singular locus, stabilizer quotient, reconstruction functors, residual torsor | proved in the manuscript                                                            | reading      |
+| Six-point recognition criterion; saturation theorem; Frobenius action         | proved in the manuscript                                                            | reading      |
+| Normalization of the companion source tensor over 𝔽₁₁                         | exact program running the companion's frozen code; printed output checkable by hand | `make check` |
+| Six ordinary nodes on the conference cubic over 𝔽₁₁                           | proved in the manuscript, with Hessian evaluations imported from a companion        | reading      |
+| No further singular point (exactly six nodes)                                 | delegated degree computation, computed two ways in exact arithmetic                 | `make check` |
+| Determinantal presentation of the conference cubic                            | not used by the manuscript; computed over 𝔽₁₁ as a cross-check                      | `make check` |
+| PDF builds without LaTeX warnings                                             | build check only                                                                    | `make check` |
+
+From the paper directory, `make check` runs the evidence programs, then lints and builds the manuscript; it needs only the Python standard library and a Nix-pinned TeX environment. An independent Singular replay of the node count is included but not run by `make check`. The verification guide states the trust boundary of each program.
+
+## Clebsch: Rigidity from Sparse Shadows
+
+This is Paper V of the five-paper series *Clebsch: Rigidity from Sparse Shadows*. The order is expository: each paper is logically independent of the others.
+
+- **I.** [*Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus*](https://doi.org/10.5281/zenodo.21652792)
+- **II.** [*Quadratic Trade Rigidity and Cubic Orientation in Conic Matching Quotients*](https://doi.org/10.5281/zenodo.21682217)
+- **III.** [*The Clebsch Cubic: Hitchin's Icosahedral Double Cover and Conference-Matrix Rigidity*](https://doi.org/10.5281/zenodo.21682515)
+- **IV.** [*Reconstructing PG(2,13), Its Conic, and Polarity from the Minimum Words of a Binary Conic Code*](https://doi.org/10.5281/zenodo.21783970)
+- **V.** *Chordal and Conference Cubics: Reconstruction and a Residual C₂-Torsor* (this paper)
+
+Related unnumbered companions: [*Exact Transversal Logical Groups of Quantum MDS–CSS Codes*](https://doi.org/10.5281/zenodo.21766797) and [*Balanced Cuts of Conference Matrices: Squared-Spectrum Rigidity and Hermitian Holonomy*](https://doi.org/10.5281/zenodo.21766747).
 
 ## AI assistance
 
@@ -64,6 +54,12 @@ exploration, literature research, exact computation, verification, and
 manuscript drafting and revision. The author checked the resulting arguments,
 computations, code, and cited sources, reviewed and edited all AI-assisted
 material, and assumes responsibility for all content.
+
+## Citation
+
+Tavis Rudd, *Chordal and Conference Cubics: Reconstruction and a Residual C₂-Torsor*, December 2026, DOI
+[10.5281/zenodo.21895530](https://doi.org/10.5281/zenodo.21895530). The repository
+is `tavisrudd/chordal-conference-reconstruction` on GitHub.
 
 ## License
 

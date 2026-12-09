@@ -48,43 +48,27 @@ Reconstruction and a Residual \(C_2\)-Torsor}
 \maketitle
 
 \begin{abstract}
-Different lossy invariants of the same source need not have the same
-geometry.  Let \(\Omega\) be the six Sylow-\(5\) subgroups of \(A_5\) and
-\(V\) the five-dimensional augmentation module of \(\F_{11}^{\Omega}\) with
-its standard quadratic form.  The \(A_5\)-invariant cubic pencil in
-\(\PP(V)\) contains a conference cubic with exactly six isolated nodes and two
-chordal cubics, each singular along a rational normal quartic; over
-\(\overline{\F}_{11}\) the conference cubic is not projectively isomorphic
-to either chordal cubic.  We prove that they nevertheless recover the same
-marked six-axis carrier.  From the singular quartic with its retained
-\(A_5\)-action we recover the constant double cover
-\(A_5/C_5\to\Omega=A_5/D_{10}\).  If either chordal line \(L\)
-of the invariant pencil is selected, we construct from the outer involution
-\(q\) mutually inverse reconstruction functors between a normalized chordal
-generator \(h\in L\) and a chosen-sign conference generator \(c\) over every
-neutral scalar extension of \(\F_{11}\).  Forgetting
-\(L\) is exactly the free quotient \((L,h,c)\mapsto(qL,-qh,c)\), which fixes
-\(c\): a residual \(C_2\)-torsor distinct from the global-negation torsor
-\(\{[B],[-B]\}\).
+Different lossy invariants of one source need not share their geometry.  Let
+\(V\) be the five-dimensional augmentation module of \(\F_{11}^{\Omega}\),
+where \(\Omega\) is the set of six Sylow-\(5\) subgroups of \(A_5\).  The
+\(A_5\)-invariant cubic pencil in \(\PP(V)\) contains a conference cubic with
+six isolated nodes and two chordal cubics singular along rational normal
+quartics; over \(\overline{\F}_{11}\) the conference cubic is projectively
+isomorphic to neither.  We prove that both nevertheless recover the same
+marked six-axis carrier.  Once a chordal line \(L\) of the pencil is
+selected, the outer involution gives mutually inverse reconstruction functors
+between normalized chordal generators and chosen-sign conference generators
+over every neutral scalar extension of \(\F_{11}\).  Forgetting \(L\) is a
+free quotient that fixes the conference generator: a residual
+\(C_2\)-torsor, distinct from the global-negation torsor \(\{[B],[-B]\}\).
 
-We also prove an intrinsic six-point recognition criterion.  If a Seidel
-matrix \(S\) represents a two-graph \(\Delta\) on a six-set, with triple
-signs \(\sigma(xyz)=S_{xy}S_{yz}S_{zx}\), pair defects
-\(m(xy)=\sum_{z\notin\{x,y\}}\sigma(xyz)\), and \(A(\Delta)\) the family of
-four-sets with constant triple sign, then
-\(16|A(\Delta)|=\sum_{\{x,y\}}m(xy)^2\), so \(A(\Delta)=\varnothing\)
-exactly when \(S^2=5I\).
-
-Finally, for every normalized symmetric conference matrix \(B\) of order
-\(n\equiv2\pmod4\), we determine the least \(\varphi=(I+B)/2\)-stable
-lattice containing \(\Z^n\), namely \(D_n^\vee=\Z^n+\Z\mathbf1/2\), and the
-algebra \(\F_2[\bar\varphi]\) it induces on \(D_n^\vee/2D_n^\vee\):
-\(\F_4\) for \(n\equiv6\pmod8\) and \(\F_2\times\F_2\) for
-\(n\equiv2\pmod8\).  At \(n=6\) the binary heart is the natural
-\(\F_4A_5\)-module \(H\); the map \([B]\mapsto\bar\varphi|_H\) identifies
-\(\{[B],[-B]\}\) with \(\{\omega,\omega^2\}\subset\F_4\), and global
-negation acts by Frobenius, an equivariant identification of principal
-\(C_2\)-torsors.
+We also prove that a two-graph on six points has no four-set of constant
+triple sign exactly when its Seidel matrix satisfies \(S^2=5I\).  Finally,
+for a normalized symmetric conference matrix \(B\) of order
+\(n\equiv2\pmod4\), the least \((I+B)/2\)-stable lattice containing \(\Z^n\)
+is \(D_n^\vee\), whose mod-two algebra is \(\F_4\) for \(n\equiv6\pmod8\)
+and split for \(n\equiv2\pmod8\); at \(n=6\) global negation acts on the
+binary heart by Frobenius.
 \end{abstract}
 
 \noindent\textbf{Keywords.} chordal cubic; conference matrix; reconstruction;
@@ -92,7 +76,7 @@ root lattice; modular representation; Frobenius descent.
 
 \smallskip
 \noindent\textbf{2020 Mathematics Subject Classification.} 20C20, 05B20,
-14N15, 11H06.
+14J30, 11H06.
 
 \section{Introduction and statement}
 \label{sec:introduction}
@@ -121,7 +105,7 @@ difference from the identity carries either selected chordal line
 isomorphically onto the conference line.  Third, retaining the standard
 quadratic form on the augmentation removes the scalar inertia that a cubic
 alone would leave after field extension.  The resulting categories are
-therefore honest metric groupoids, and their exact forgetful fibres can be
+therefore metric groupoids, and their exact forgetful fibres can be
 computed.  Fourth, the same recovered six-set supports an integral
 root--weight normalization.  In order six, its residue is the natural
 \(\F_4A_5\)-heart, and transport by the outer normalizer acts on it by Frobenius.
@@ -144,14 +128,21 @@ chordal scheme is reduced and exhaustive in characteristic eleven.  The
 unmarked chordal geometry has the larger
 automorphism group \(\PGL_2\) \cite[\S5]{CheltsovEtAl2025Chordal}.
 Conference switching follows Goethals--Seidel
-\cite[\S\S1--3]{GoethalsSeidel1967}, and the order-six switching class is
+\cite[\S\S1--3]{GoethalsSeidel1967}, who speak of C-matrices and their
+equivalence, and the order-six switching class is
 classical \cite{BMS1979}.  A representative of this class is the
 zero-energy jammed state of the discrete social-balance model of Marvel,
 Strogatz and Kleinberg \cite{MarvelStrogatzKleinberg2009}; its positive edges
-form a five-cycle.  Gillespie studies coherent and incoherent four-set
-counts for regular two-graphs \cite[\S4.1]{GillespieTwoGraph}, while the
-fourth-power equality criterion for conference Seidel matrices appears in
-Iranmanesh--Askari Farsangi \cite[Theorem~2.4]{IranmaneshFarsangi2015}.
+form a five-cycle.  For a regular two-graph on \(n\) points with \(a\)
+coherent triples through each pair, Taylor proved that every coherent triple
+lies in exactly \(b\) coherent four-sets, where \(n=3a-2b\)
+\cite[Proposition~3.1]{Taylor1977}, as quoted by Gillespie
+\cite[\S2.2]{GillespieTwoGraph}; Gillespie counts the coherent and incoherent
+four-sets of regular two-graphs \cite[\S4.1]{GillespieTwoGraph}.  Our aligned
+four-sets are his coherent and incoherent ones.  The fourth-power equality
+criterion for conference Seidel matrices is the case of fourth powers in the
+eigenvalue power-sum bound of Iranmanesh--Askari Farsangi
+\cite[Theorem~2.4]{IranmaneshFarsangi2015}.
 The six-axis carrier is classical in icosahedral form.  Rauschning and
 Slodowy realize the rational six-dimensional \(A_5\)-module on
 inversion-odd functions on a class \(C\) of twelve elements of order
@@ -159,13 +150,14 @@ five.  Their adjacency operator \(\Delta\), which sums over the five
 \(g'\in C\) with \(gg'\) of order three, commutes with \(A_5\) and
 satisfies \(\Delta^2=5\); its two eigenspaces are the Galois-conjugate
 three-dimensional representations, also exchanged by an outer
-automorphism \cite[\S2, pp.~688--689]{RauschningSlodowy2002}.  In a basis
-of one element from each inverse pair, \(\Delta\) is a normalized
-order-six symmetric conference matrix.  Transport to the other class by
-\(g\mapsto g^2\) commutes with \(A_5\) and squares to \(5\), so it is
-\(\pm\Delta\); one matrix entry shows that it is \(-\Delta\).  The
-unmarked exchange \(B\leftrightarrow-B\) of the two golden eigenspaces is
-therefore classical in characteristic zero.
+automorphism \cite[\S2, pp.~688--689]{RauschningSlodowy2002}.  Two
+consequences of their description are used here; they are not stated
+there.  In a basis of one element from each inverse pair, \(\Delta\) is a
+normalized order-six symmetric conference matrix.  Transport to the other
+class by \(g\mapsto g^2\) commutes with \(A_5\) and squares to \(5\), so it
+is \(\pm\Delta\); one matrix entry shows that it is \(-\Delta\).  Thus, in
+characteristic zero, the exchange of the two golden eigenspaces is induced
+by \(B\mapsto-B\), a direct consequence of their construction.
 Lemma~\ref{lem:six-point-alignment-recognition} gives the direct order-six
 defect count used here.  Our claims concern the marked compatibility,
 normalization, exact information loss, and the root--weight residue obtained
@@ -188,8 +180,15 @@ Write
                    \Pi=\Sym^3(A_0^*)^G.
 \]
 
-The standard order-six conference class determines an unordered pair of
-opposite actual cubics \(\{\pm c_B\}\subset\Pi\).  A literal outer permutation
+For a symmetric conference matrix \(B\) indexed by \(\Omega_0\), its
+\emph{triangle cubic} is the restriction to \(A_0\) of
+\[
+ c_B=\sum_{\{x,y,z\}\subset\Omega_0}B_{xy}B_{yz}B_{zx}\,x_xx_yx_z .
+\]
+Switching \(B\mapsto DBD\) leaves every triangle sign, hence \(c_B\),
+unchanged, and \(c_{-B}=-c_B\).  The standard order-six conference class
+determines an unordered pair of
+opposite actual cubics \(\{\pm c_B\}\subset\Pi\) (Lemma~\ref{lem:conference-pair}).  A literal outer permutation
 of \(\Omega_0\) induces a linear involution \(q_\Pi\) on \(\Pi\); its definition
 is independent of the chosen representative of the outer coset because \(G\)
 acts trivially on \(\Pi\).
@@ -410,7 +409,7 @@ unity and \(\sqrt5=4\), and \(11\nmid60\), so it is a splitting field for
 this calculation and the summands are absolutely irreducible.
 Because \(11\nmid60\), the central character idempotent
 \[
- e_5=\frac5{60}\sum_{g\in G}\chi_5(g)g
+ e_5=\frac5{60}\sum_{g\in G}\chi_5(g^{-1})g
 \]
 is defined over \(\F_{11}\), is idempotent, and has rank five.  The
 degree-six permutation character is \(\mathbf1+\chi_5\), so \(A_M\cong V_5\).
@@ -433,7 +432,8 @@ coordinates is
      \end{pmatrix}.
 \]
 Its sheet reversal is \(-H\).  In the normalization used below, the
-matching-quotient pivot is \(3\), and the outer-difference coefficient is \(8\).
+matching-quotient pivot is \(3\); the separate outer-difference coefficient
+\(8\) of Proposition~\ref{prop:outer-pencil-action} is computed there.
 \end{proposition}
 
 \begin{proof}
@@ -445,7 +445,7 @@ geometric discriminator is whether the Veronese quartic becomes the singular
 curve.  The direct comparison fails this test and the outer-twisted
 comparison passes it.
 
-For completeness, we print the normalization leaf.  Choose the axis basis
+The normalization is explicit.  Choose the axis basis
 \(e_i-e_6\) of \(A_M\) and the reduced-pivot basis of \(W_5\) in
 \cite{RuddFactorization2026}.  The
 bridge line is generated by
@@ -466,7 +466,7 @@ projection of \(\mu_3\), its axis cubic is
  \widetilde h_M=
  \operatorname{Pol}\!\left(\Sym^3(B_0T^{-1})\nu\right).
 \]
-Here is the complete finite calculation.  Order the cubic monomials as
+The output of this calculation is as follows.  Order the cubic monomials as
 \[
              \mathcal M=(x_ix_jx_k)_{0\leq i\leq j\leq k\leq4}.
 \]
@@ -486,8 +486,11 @@ before the sheet is
 reversed.  Hence the other sheet is \(-h_M\), rather than a separately
 projectivized generator.
 
-After the nontrivial element of \(\operatorname{Out}(A_5)\), the unique
-binary-quartic projectivity is
+After the nontrivial element of \(\operatorname{Out}(A_5)\), one
+projectivity carrying \([h_M]\) to the Hankel line \([H]\) is the following;
+any two such differ by an element of the projective stabilizer of \([H]\),
+which contains the three-dimensional group \(\PGL_2\) acting on the
+binary-quartic coordinates:
 \[
  U=\begin{pmatrix}
  0&0&3&5&3\\
@@ -504,18 +507,14 @@ coefficient vector gives the polynomial identity
 \]
 Indeed, the coefficients of
 \(z_0z_2z_4,z_0z_3^2,z_1^2z_4,z_2^3,z_1z_2z_3\) are respectively
-\(8,-8,-8,-8,16\), and every other coefficient is zero.  Thus the equality
-is visible term by term, rather than inferred from a singular-point census.
-The conference cubic has isolated nodes by
-Proposition~\ref{prop:nodes-mod-eleven} and therefore spans a different line.  This
-proves the placement without an exhaustive cubic comparison.
+\(8,-8,-8,-8,16\), and every other coefficient is zero.
 \end{proof}
 
 The displayed matrices only fix the bridge between the frozen matching-quotient basis
 and the intrinsic carrier.  Every subsequent argument uses the recovered
 metric shadow, its special orbit, and its normalizer.  The exact replay named
-in Section~\ref{sec:verification} checks this normalization leaf
-independently, but no later theorem depends on a coefficient census.
+in Appendix~\ref{sec:verification} recomputes this normalization, but no
+later theorem depends on a coefficient census.
 
 \section{The marked singular quartic recovers the axes}
 \label{sec:singular}
@@ -584,17 +583,24 @@ projectively isomorphic to either chordal cubic.
 \label{rmk:node-count-complete}
 Proposition~\ref{prop:nodes-mod-eleven} exhibits six nodes and does not by
 itself exclude further singular points.  The singular scheme of \(c_B=0\) is
-in fact exactly those six reduced points, over \(\overline{\F}_{11}\) as well,
-and one step of that is delegated: the checker
-\texttt{verification/evidence/conference\_node\_completeness.py} computes the
+in fact exactly those six reduced points, over \(\overline{\F}_{11}\) as well.
+This exactness is not proved in the text.  One step is a delegated
+computation: the checker \texttt{conference\_node\_completeness.py} of
+Appendix~\ref{sec:verification} computes the
 Hilbert numerator of the conference Jacobian ideal over \(\F_{11}\) in the
 degree-reverse-lexicographic order and finds the projective scheme finite of
-degree six.  Six distinct singular points with Hessian of rank four account
-for that degree with multiplicity one each, so nothing else is singular and
-the scheme is reduced.  The same run returns Hilbert polynomial \(4d+1\) for
-the chordal Jacobian scheme, which leaves no room for an isolated point beside
-the rational normal quartic.  Nothing below uses the exactness; it sharpens
-Proposition~\ref{prop:nodes-mod-eleven} rather than supporting it.
+degree six.  The rest is the following argument.  Six distinct singular
+points with Hessian of rank four account for that degree with multiplicity
+one each, so nothing else is singular and the scheme is reduced; the Hilbert
+polynomial does not change under field extension.  The same run returns
+Hilbert polynomial \(4d+1\) for the chordal Jacobian scheme, which leaves no
+room for an isolated point beside the rational normal quartic.  The
+exactness is used only in the description of the conference cubic after
+Lemma~\ref{lem:six-point-alignment-recognition} and in the implication
+\(c\Rightarrow\Sing(c)=\Omega_0\) of
+Section~\ref{subsec:dependencies}.  No numbered result uses it: the
+distinctness of the conference and chordal lines needs only the isolated
+nodes of Proposition~\ref{prop:nodes-mod-eleven}.
 \end{remark}
 
 \begin{proposition}[The special orbit and its stabilizer quotient]
@@ -612,39 +618,50 @@ For the matching-quotient shadow this quotient is the original six-set \(X_M\).
 \end{proposition}
 
 \begin{proof}
-The rational normal quartic spans \(\PP(A_0)\), so an element acting trivially
-on \(R\) acts projectively trivially on \(A_0\).  The augmentation action is
-faithful, and therefore \(G\) acts faithfully on \(R\cong\PP^1\), hence through
-\(\PGL_2(11)\).  Its composite with the determinant-class quotient
-\(\PGL_2(11)/\operatorname{PSL}_2(11)\cong C_2\) is trivial because
-\(G\cong A_5\) is simple.  Thus \(G\) lies in
-\(\operatorname{PSL}_2(11)\).  For \(x\in R(\F_{11})\), its
-stabilizer lies in the
-order-\(55\) Borel subgroup of \(\operatorname{PSL}_2(11)\), hence has order
-dividing \(\gcd(60,55)=5\).  A Sylow \(5\)-subgroup is split and fixes two
-points.  Distinct Sylow \(5\)-subgroups cannot share a fixed point, since
-the point stabilizer has order at most five.  The six Sylow subgroups
-therefore supply \(6\cdot2=12\) distinct points, exhausting \(R(\F_{11})\).
-Every point stabilizer is \(C_5\), the action is transitive, and the six
-fixed-point pairs form
-\[
- G/N_G(C_5)\cong A_5/D_{10}.
-\]
-The stabilizer of each pair of the original matching is also \(D_{10}\), and
-this subgroup is self-normalizing in \(G\).  Hence it fixes a unique matching
-pair in the transitive \(G/D_{10}\) action.  Sending a singular point
-to the matching pair fixed by the normalizer of its stabilizer therefore
-gives the intrinsic map
+The argument works over the given field \(K\) and does not use that \(R\)
+descends to \(k\).  The rational normal quartic spans \(\PP(A_0)\), so an
+element acting trivially on \(R\) acts projectively trivially on \(A_0\).  The
+augmentation action is faithful and \(G\) is simple, so \(G\) acts faithfully
+on \(R_{\overline K}\cong\PP^1_{\overline K}\).
+
+Let \(P\in\operatorname{Syl}_5(G)\) with generator \(g\).  The permutation
+character gives \(\chi_5(g)=0\), so the eigenvalues of \(g\) on \(A_0\) are
+the five fifth roots of unity, each once; they lie in \(k\) because
+\(\mu_5\subset k^\times\).  Hence the fixed points of \(g\) on \(\PP(A_0)\)
+are five \(k\)-rational eigenlines.  On \(R_{\overline K}\cong\PP^1\), the
+element \(g\) acts as an element of order five of \(\PGL_2\); since the
+characteristic is not five it is semisimple, so its fixed-point scheme on
+\(R\) consists of exactly two reduced points.  These lie among the five
+eigenlines, so \(R^P\) is two \(k\)-rational reduced points.
+
+Two distinct Sylow \(5\)-subgroups generate \(G\), since the only proper
+subgroups of \(A_5\) of order divisible by five are the \(C_5\) and
+\(D_{10}\), each containing a single Sylow \(5\)-subgroup.  A point fixed by
+two of them would be fixed by \(G\); but the stabilizer of a point of
+\(\PP^1\) in \(\PGL_2\) is a Borel subgroup, which is solvable, and \(G\) is
+not.  Hence the six sets \(R^P\) are disjoint, and \(Z_5\) is a split finite
+étale scheme of degree twelve.
+
+Let \(x\in R^P\).  Its stabilizer contains \(P\) and is solvable, so it is
+\(P\) or \(N_G(P)\cong D_{10}\).  The group \(N_G(P)\) permutes the two
+points of \(R^P\); if it fixed \(x\) it would fix both, hence lie in the
+stabilizer of two points of \(\PP^1\), a torus, which is abelian.  Thus the
+stabilizer of \(x\) is exactly \(P\cong C_5\), the involutions of
+\(N_G(P)\) exchange the two points of \(R^P\), and \(G\) acts transitively
+on \(Z_5\).  Since \(\Omega_0=\operatorname{Syl}_5(G)\), the stabilizer map
+\(x\mapsto\Stab_G(x)\) is the \(G\)-map
 \[
  A_5/C_5\longrightarrow A_5/D_{10},
  \qquad gC_5\longmapsto gN_G(C_5),
 \]
-with fibres of size two.  This proves the assertion over \(k\).
+with fibres of size two.  The points are \(k\)-rational, so the description
+commutes with every scalar extension.
 
-The fixed points of a generator of \(C_5\) are its two distinct eigenlines,
-already defined over \(k\) because \(\mu_5\subset k^\times\).  Thus the six
-pairs are reduced, disjoint, and constant.  The description commutes with
-every scalar extension \(K/k\), proving the scheme statement.
+For the matching-quotient shadow, the stabilizer of each pair of the
+original matching is also \(D_{10}\), and this subgroup is self-normalizing
+in \(G\).  Hence it fixes a unique matching pair in the transitive
+\(G/D_{10}\) action.  Sending a singular point to the matching pair fixed by
+the normalizer of its stabilizer identifies the quotient with \(X_M\).
 \end{proof}
 
 \begin{lemma}[The intrinsic conference pair]
@@ -743,12 +760,11 @@ empty-alignment fibre at that sharp six-point boundary: it is precisely the
 unmarked conference locus.  The recovered \(A_5\)-action then selects the
 opposite pair needed here.
 
-By Proposition~\ref{prop:nodes-mod-eleven} and
-Remark~\ref{rmk:node-count-complete} this triangle cubic has exactly six
-ordinary nodes in projective-frame position.  Since \(H_M\) is singular along a curve,
-the conference and chordal lines are distinct.  The point is causal: the
-conference pair was constructed from the recovered six-set, not inserted
-among the recognition axioms.
+By Proposition~\ref{prop:nodes-mod-eleven}, this triangle cubic has six
+ordinary nodes in projective-frame position, and by the delegated computation
+of Remark~\ref{rmk:node-count-complete} it has no other singular point.
+Since \(H_M\) is singular along a curve, while the conference cubic has
+isolated singular points, the conference and chordal lines are distinct.
 
 \section{Outer difference and the chosen conference sign}
 \label{sec:outer-companion}
@@ -757,7 +773,7 @@ The ordinary character of the augmentation module is
 \[
                     \chi_5=(5,1,-1,0,0)
 \]
-on the classes \(1,2A,3A,5A,5B\).  The symmetric-cube formula gives
+on the classes \(1,2,3,5A,5B\).  The symmetric-cube formula gives
 \[
        \chi_{\Sym^3 A_0^*}=(35,3,2,0,0),
 \]
@@ -802,8 +818,12 @@ Definition~\ref{def:metric-chordal-shadow}.
 \end{proposition}
 
 \begin{proof}
-Take the literal odd permutation \((3\ 4\ 5\ 6)\) of the recovered
-six-set, an element of \(N_{S(\Omega_0)}(G)\setminus G\).  In the basis \(e_i-e_6\), its augmentation matrix is
+Label the six pairs of the matching \(M\) of
+Section~\ref{sec:introduction} by \(1,\ldots,6\) in the order displayed
+there; these are the labels of the basis \(e_i-e_6\), and \(G\) acts by
+permuting the pairs.  The odd
+permutation \((3\ 4\ 5\ 6)\), in cycle notation, normalizes \(G\) and is
+not in \(G\); it is therefore an element of \(N_{S(\Omega_0)}(G)\setminus G\).  In the basis \(e_i-e_6\), its augmentation matrix is
 \[
  Q=\begin{pmatrix}
  1&0&0&0&0\\
@@ -813,8 +833,9 @@ six-set, an element of \(N_{S(\Omega_0)}(G)\setminus G\).  In the basis \(e_i-e_
  0&0&0&1&0
  \end{pmatrix}.
 \]
-Global negation of the conference representative changes every triangle sign, hence sends
-\(c_B\) to \(-c_B\).  Proposition~\ref{prop:paper-ii-placement} identifies
+By Lemma~\ref{lem:conference-pair}, the outer permutation carries \([B]\)
+to \([-B]\), and global negation changes every triangle sign; hence
+\(q_\Pi c_B=-c_B\).  Proposition~\ref{prop:paper-ii-placement} identifies
 the matching-quotient line with the chordal line and fixes its pivot scalar.  Comparing one
 coefficient now makes the remaining scalar transparent.  With the monomial
 order \(\mathcal M\) of Proposition~\ref{prop:paper-ii-placement}, the choice of \(c_B\) and coefficient
@@ -823,9 +844,19 @@ normalization give
  [x_0^2x_1]c_B=1,\qquad [x_0^2x_1]h=1,\qquad
  [x_0^2x_1]q_\Pi h=9.
 \]
-Thus \([x_0^2x_1](q_\Pi h-h)=8\).  Since both sides lie in the
-one-dimensional anti-invariant line, this comparison proves the displayed
-formula.  The independence of the outer representative was proved above.
+The first is the choice of sign of \(c_B\), the second is the
+normalization of \(h=h_M\), and the third follows by substituting
+\(x\mapsto Qx\) in the printed coefficient vector of \(h_M\).  Since \(\tau^2\in G\)
+and \(G\) acts trivially on \(\Pi\), \(q_\Pi^2=1\).  The equation
+\(q_\Pi c_B=-c_B\) shows \(q_\Pi\ne1\), and \([x_0^2x_1]q_\Pi h=9\ne-1\)
+shows \(q_\Pi h\ne-h\), so \(q_\Pi\ne-1\).  Hence the involution \(q_\Pi\) of
+the two-dimensional space \(\Pi\) has one-dimensional eigenlines; in
+particular \(\Pi^-=\ker(q_\Pi+1)=k\,c_B\), and \(h\notin\Pi^-\), so
+\((c_B,h)\) is a basis.  Since \((q_\Pi+1)(q_\Pi-1)=0\), the vector
+\((q_\Pi-1)h\) lies in \(\Pi^-\), and its \(x_0^2x_1\)-coefficient is
+\(9-1=8\).  This proves \((q_\Pi-1)h=8c_B\) and the displayed matrix; the
+chordal line \(kh\) is moved to \(k(h+8c_B)\ne kh\).  The independence of
+the outer representative was proved above.
 \end{proof}
 
 \begin{lemma}[The two chordal lines]
@@ -851,8 +882,8 @@ trivially on \(R_f\), it would act projectively trivially on the span
 
 Thus \(R_f\) determines a faithful two-dimensional projective representation
 of \(A_5\).  Because \(11\nmid120\), the representation theory of the binary
-icosahedral cover is semisimple and has the same character table as in
-characteristic zero.  Its irreducible degrees are
+icosahedral cover is semisimple and its Brauer characters coincide with
+the ordinary characters of characteristic zero.  Its irreducible degrees are
 \[
                        1,2,2,3,3,4,4,5,6;
 \]
@@ -870,14 +901,41 @@ therefore at most two chordal lines.  Proposition
 outer permutation supplies the other.  They are distinct because
 \((q_\Pi-1)h=8c_B\ne0\).  Both are defined over \(k\).
 
-It remains to exclude an infinitesimal thickening.  A first-order chordal
-deformation carries its scheme-theoretic singular quartic with it.  The
-projective action on that quartic has no infinitesimal deformation because
-\(H^1(G,\mathfrak{pgl}_2)=0\): averaging is valid since \(|G|\) is invertible
-in \(k\).  Once the projective action is fixed, the equivariant Veronese
-embedding has no projective tangent because the preceding Hom space is a
-line.  Thus both points are reduced.  The final assertion follows after
-base change.
+It remains to exclude an infinitesimal thickening.  Let \(f\) be one of the
+two chordal forms and \(\mathcal O\) the orbit of \([f]\) under
+\(\PGL(A_0)\), and let \(X\in\mathfrak{gl}(A_0)\) act on cubics as the
+derivation \(X\cdot f\).  The intersection is reduced at \([f]\) if the
+tangent spaces of \(\mathcal O\) and \(\PP(\Pi)\) at \([f]\) meet in zero.
+
+First, the orbit map is separable, so that
+\(T_{[f]}\mathcal O=\{X\cdot f\}/\overline k f\).  The stabilizer of \([f]\)
+contains the three-dimensional group of projectivities preserving \(R_f\),
+since every automorphism of \(R_f\cong\PP^1\) extends to \(\PP(A_0)\) and
+preserves the secant variety \(\{f=0\}\).  Conversely, suppose that
+\(X\cdot f\in\overline k f\).  Since \([\partial_i,X\cdot{-}]\) is a linear
+combination of the \(\partial_j\), the derivation \(X\cdot{-}\) preserves
+the Jacobian ideal of \(f\), hence its saturation, which is the ideal of
+\(R_f\) by Lemma~\ref{lem:hankel-singular-locus}.  The vector field induced
+by \(X\) on \(\PP(A_0)\) is therefore tangent to \(R_f\), and restricts to a
+global vector field on \(R_f\cong\PP^1\); these form a three-dimensional
+space.  If the restriction vanishes, then \(Xv\in\overline k v\) for every
+\(v\) on the cone over \(R_f\), and since \(R_f\) contains six points in
+general position, \(X\) is scalar.  Hence
+\(\{X:X\cdot f\in\overline k f\}\) has dimension at most four, the Lie
+algebra of the stabilizer in \(\mathfrak{pgl}(A_0)\) has dimension at most
+three, and the stabilizer is smooth of dimension three.  This is the
+separability claim.
+
+Now suppose that \(X\cdot f\) represents a tangent vector to
+\(\PP(\Pi)\), that is, \(X\cdot f\in\Pi_{\overline k}\).  Then \(X\cdot f\)
+is \(G\)-invariant.  Since \(f\) is \(G\)-invariant,
+\(g\cdot(X\cdot f)=(gXg^{-1})\cdot f\), and averaging over \(G\), which is
+possible because \(|G|\) is invertible in \(k\), gives
+\(X\cdot f=\bar X\cdot f\) with
+\(\bar X=|G|^{-1}\sum_{g}gXg^{-1}\in\End_G(A_0\otimes\overline k)=\overline k\).
+Thus \(X\cdot f\in\overline k f\), and the tangent vector is zero.  Both
+points are therefore reduced.  The final assertion follows after base
+change.
 \end{proof}
 
 \begin{corollary}[Selected-line bridge]
@@ -903,7 +961,7 @@ other chordal line is \(q_\Pi L\), and
 assertion follows from linearity.
 \end{proof}
 
-The line \(L\) is not cosmetic.  The conference package remembers the
+The conference package remembers the
 unordered pair \(\{L,q_\Pi L\}\), but no one member of it.  Moreover
 \[
        (q_\Pi-1)(-q_\Pi h)=(q_\Pi-1)h.
@@ -1010,9 +1068,10 @@ entry.  This proves essential surjectivity from the conference side.
 
 For full faithfulness, fix a normalizer label \(\tau\).  A projectivity
 carrying the recovered six-point frame according to \(\tau\) is unique, so
-any two linear lifts differ by a scalar \(\lambda\).  The metric and the
-actual cubic impose \(\lambda^2=\lambda^3=1\), hence \(\lambda=1\); this is
-where the metric removes the hidden \(\mu_3\)-inertia.  Thus the pair
+any two linear lifts differ by a scalar \(\lambda\).  The metric imposes
+\(\lambda^2=1\); this is where the metric removes the hidden
+\(\mu_3\)-inertia.  Of the two lifts \(\pm F\), exactly one carries \(h\) to
+\(h'\), because \((-F)_\#h=-F_\#h\).  Thus the pair
 \((\tau,F)\) is determined on either side.  The singular scheme is functorial
 under \(F\), the stabilizer map is functorial under \(\sigma_\tau\), and the
 conference pair and \(q_\Pi\) are defined from the literal normalizer action.
@@ -1043,14 +1102,16 @@ notation \(\cC_{\mathrm{ch}}/\langle uq\rangle\) in the theorem means this
 action groupoid, including its morphisms and isotropy, rather than only an
 orbit set.
 
-\subsection{The dependency lattice}
+\subsection{Dependencies among the retained data}
+\label{subsec:dependencies}
 
-The marking structure is not the Boolean lattice on a list of names.  Its
-basic implications are
+The retained data are not independent.  The basic implications are
 \[
  h\Rightarrow L=Kh,\qquad (q_\Pi,h)\Rightarrow c,\qquad
- c\Rightarrow\Sing(c)=\Omega_0.
+ c\Rightarrow\Sing(c)=\Omega_0,
 \]
+the last by Proposition~\ref{prop:nodes-mod-eleven} and the delegated
+computation of Remark~\ref{rmk:node-count-complete}.
 Before scalar normalization, forgetting a generator while retaining its line
 has fibre \(K^\times\).  After \(\alpha^2=8^2\), it has the two sheet signs.
 With \(u=-I\), the three nontrivial actions are
@@ -1061,8 +1122,8 @@ With \(u=-I\), the three nontrivial actions are
  uq&:(L,h,c)\longmapsto(qL,-qh,c).
 \end{aligned}
 \]
-Here \(u\) is an automorphism only after the actual sign has been forgotten,
-and \(q\) is a morphism only in the metric normalizer groupoid, where its
+Here \(u\) is the morphism \((1,-I)\) from \(h\) to \(-h\); it is an
+automorphism only of objects whose sign has been forgotten.  Likewise \(q\) is a morphism only in the metric normalizer groupoid, where its
 outer relabeling \(\sigma_\tau\) is part of the morphism.
 At the fully forgotten vertex, and only there, these transformations give a
 free transitive Klein-four action.
@@ -1085,7 +1146,7 @@ unordered chordal and conference pairs & \(C_2\times C_2\) & \(u,q\)\\
 
 After \(L\) is fixed, the sheet sign and the choice between \(c\) and \(-c\)
 are not independent: \(8^{-1}(q_\Pi-1)\) identifies them.  The table therefore
-records a dependency lattice rather than four unrelated counts.
+records dependent data rather than four unrelated counts.
 
 \section{The source functors and their return}
 \label{sec:source-return}
@@ -1199,7 +1260,6 @@ permutation pairing,
 \[
                   D(\Omega)^\vee=P+\Z\frac{\mathbf1_\Omega}{2}.
 \]
-Conflating the two lattices hides both the rank and the factor of two.
 
 \begin{proposition}[The common six-point heart]
 \label{prop:common-heart}
@@ -1277,7 +1337,7 @@ This proves stability and minimality.  A diagonal switching matrix sends
 The polynomial identity follows directly from \(B^2=(n-1)I\).  Reducing it
 modulo two gives the displayed algebra.  When \(m\) is odd the polynomial is
 \(t^2+t+1\), hence the algebra is \(\F_4\).  When \(m\) is even it is
-\(t(t+1)\).  The action is not a scalar quotient: in the basis
+\(t(t+1)\).  In the basis
 \(h,e_1,\ldots,e_{n-1}\),
 \[
  \bar e_0=\sum_{i>0}\bar e_i,\qquad
@@ -1297,8 +1357,7 @@ order-six conference operator recovered above.  Put
  M=L^{\max}/2L^{\max}.
 \]
 Then \(\varphi^2-\varphi-1=0\), so \(M\) is a three-dimensional vector space
-over \(\F_4=\F_2[\bar\varphi]\).  This normalization-before-reduction is
-essential:
+over \(\F_4=\F_2[\bar\varphi]\).  For comparison,
 \[
  \Z[B]/2\simeq\F_2[\epsilon]/(\epsilon^2),\qquad
  \Z[\varphi]/2\simeq\F_4.
@@ -1320,23 +1379,38 @@ is nonsplit.  As an \(\F_2G\)-module, \(H\cong H_{\Omega_0}\).
 \end{proposition}
 
 \begin{proof}
+First, the action.  For \(g\in G\), the permutation matrix \(P_g\) carries
+\(B\) to a switching-equivalent matrix, so \(D_gP_g\) commutes with \(B\) for
+a diagonal sign matrix \(D_g\).  This \(D_g\) is unique up to \(\pm I\),
+because \(DBD=B\) forces \(D_xD_y=1\) for all \(x\ne y\).  The signed
+permutation \(D_gP_g\) preserves \(D_6^\vee\), and \(-I\) acts trivially on
+\(M\), so its action on \(M\) depends only on \(g\); since a product of
+lifts of \(g\) and \(g'\) is a lift of \(gg'\), this is an action of \(G\).
+It commutes with \(\bar\varphi\).  The unsigned permutations do not commute
+with \(B\), and the signs matter on \(M\).
+
 Use the integral basis \(h,e_1,\ldots,e_5\) of \(D_6^\vee\).  Directly from
-the signed permutation action,
+this action,
 \[
  H=\left\{(0,x_1,\ldots,x_5):
                    \sum_{i=1}^5x_i=0\right\}.
 \]
-The stabilizer of the chosen class \([B]\) commutes with \(B\), hence with \(\varphi\), so
+Since the signed lifts commute with \(B\), hence with \(\varphi\),
 \([G,M]\) is stable under \(\bar\varphi\).  It therefore has dimension two
 over \(\F_4\).
 The quotient is an \(\F_4\)-line, and \(G\) acts trivially because \(G\) is
-perfect.  Here is the full nonsplitting calculation.  Take the generators
-whose underlying six-point permutations are
+perfect.  For the nonsplitting calculation, label \(\Omega_0\) by
+\(0,\ldots,5\) and take for \(B\) the normalized conference matrix whose
+first row and column are positive off the diagonal and whose other negative
+entries lie on the pentagon \(1\,4\,3\,2\,5\), that is, at the pairs
+\(\{1,4\},\{3,4\},\{2,3\},\{2,5\},\{1,5\}\).  Take the generators of its
+stabilizer whose underlying permutations, in one-line notation (the images
+of \(0,\ldots,5\) in order), are
 \[
  (0,1,3,2,5,4),\qquad (1,2,0,5,3,4);
 \]
-they have orders two and three and generate the transitive \(A_5\).  Their
-actions on a vector
+they have orders two and three and generate the transitive \(A_5\).  Through
+their signed lifts, their actions on a vector
 \(a=(a_0,a_1,\ldots,a_5)\in M\), written in this binary basis, are
 \[
 \begin{aligned}
@@ -1356,7 +1430,7 @@ perfect, every one-dimensional representation over \(\F_4\) is trivial.
 Therefore \(M\) has no invariant \(\F_4\)-line, and the sequence is
 nonsplit.
 
-For completeness, the commutators of the same two generators span the four
+The commutators of the same two generators span the four
 binary vectors
 \[
 \begin{gathered}
@@ -1372,7 +1446,8 @@ submodule.
 
 We also record the representation-theoretic identification needed below.
 The action of \(G\) on \(H\) is nontrivial, hence faithful because \(A_5\) is
-simple.  Its determinant is trivial because \(A_5\) is perfect.  Therefore
+simple.  Its determinant, for the \(\F_4\)-structure given by
+\(\bar\varphi\), is trivial because \(A_5\) is perfect.  Therefore
 its image lies in \(\operatorname{SL}_2(\F_4)\); both groups have order
 \(60\), so the action identifies \(G\) with
 \(\operatorname{SL}_2(\F_4)\) and \(H\) with one of its two
@@ -1549,48 +1624,6 @@ This completes the proof of Theorem~\ref{thm:normalization-residue-intro}:
 this paper does not merge the upper and lower branches; it identifies the
 common reason that their final ambiguity is a Frobenius orbit.
 
-\section{Verification and trust boundary}
-\label{sec:verification}
-
-Every load-bearing argument above is printed in the manuscript: the Hankel
-Jacobian saturation, the two-point chordal classification, the stabilizer
-quotient, the outer-difference bridge, the groupoid fibres, the root--weight
-saturation, the natural-module commutant, and the triangle-presentation Ext
-calculation.  The paper-owned standard-library checker
-\begin{center}
-\small\ttfamily
-verification/evidence/paper\_ii\_chordal\_axis.py
-\end{center}
-has schema \texttt{paper-v-chordal-axis-v2}.  It independently reconstructs the matching
-quotient from the frozen matching-quotient arithmetic
-\cite{RuddFactorization2026}, computes the central projector
-and both intertwiner spaces, checks all cubic coefficients, enumerates the
-rational singular loci, and determines the pencil action.  Its exact output
-is the adjacent JSON file.  The JSON names, sizes, and hashes both frozen
-inputs.  Their SHA-256 values
-begin \texttt{d2100485} for the matching-module source and
-\texttt{d45512c9} for the orbit-scout data; the unabbreviated values are part
-of the machine-readable proof interface.  From the paper directory the
-paper-local replay is
-\begin{center}
-\small\ttfamily
-make evidence
-\end{center}
-and returns \texttt{CHECK OK (NO\_MATCH)}; \texttt{NO\_MATCH} records the
-failure of the literal conference-line identification, not a failed check.
-That target runs a second checker as well, which certifies completeness of the
-node count; its reduction is Remark~\ref{rmk:node-count-complete}, and its
-schema, terminal, and hashes are recorded in the adjacent JSON certificate.
-A separately written cold replay reproduced the normalized coefficient
-vector; its full byte SHA-256 is recorded in the adjacent JSON certificate.
-The execution is replay evidence for Proposition
-\ref{prop:paper-ii-placement}, not a premise of the classification theorem.
-In particular, it substitutes for none of Lemma
-\ref{lem:hankel-singular-locus}, Proposition~\ref{prop:special-orbit},
-Lemma~\ref{lem:six-point-alignment-recognition},
-Theorem~\ref{thm:conference-saturation}, or Proposition
-\ref{prop:extension-line}.
-
 \section{Conclusion}
 \label{sec:conclusion}
 
@@ -1686,6 +1719,74 @@ Distinct shadows need not become isomorphic in order to encode equivalent
 source data; what matters is whether the ambiguity left after reconstruction
 can itself be isolated and rigidified.
 
+\appendix
+\section{Verification and trust boundary}
+\label{sec:verification}
+
+The body prints the arguments for the Hankel Jacobian saturation, the
+two-point chordal classification and its reducedness, the stabilizer
+quotient, the outer-difference bridge, the groupoid fibres, the root--weight
+saturation, the commutant of the natural module, and the Ext calculation
+from the triangle presentation.  Three inputs are not proved in the text.  The coefficient
+vector of \(\widetilde h_M\) in Proposition~\ref{prop:paper-ii-placement} is
+the output of the computation described below; its \(G\)-invariance and the
+identity \(U(h_M)=8H\) can be checked from the printed data alone.  The
+gradient and Hessian evaluations at the frame points in
+Proposition~\ref{prop:nodes-mod-eleven} are imported from
+\cite{RuddRigidity2026}.  The exactness of the node count rests on the
+delegated degree computation of Remark~\ref{rmk:node-count-complete}.
+
+The standard-library checker
+\begin{center}
+\small\ttfamily
+verification/evidence/paper\_ii\_chordal\_axis.py
+\end{center}
+rebuilds the matching quotient by running the companion's matching-module
+code \cite{RuddFactorization2026}, stored with the data files it reads
+under \texttt{verification/evidence/frozen/}.  The coefficient vector is
+therefore a trusted execution of that code.  The checker computes the
+central projector and both intertwiner spaces, checks all cubic
+coefficients, enumerates the rational singular loci, and determines the
+pencil action.  Its exact output is the adjacent JSON file, which records
+the size and SHA-256 hash of every frozen input and the SHA-256 hash of the
+normalized coefficient vector, so that a reimplementation can be compared
+byte for byte.  The second checker,
+\texttt{conference\_node\_completeness.py}, performs the degree computation
+of Remark~\ref{rmk:node-count-complete}.  The third,
+\texttt{determinantal\_presentation.py}, checks over \(\F_{11}\) a
+determinantal presentation of the conference cubic as a cross-check of the
+node count; no argument of this paper uses it.  A fourth program,
+\texttt{generate\_sparse\_shadow\_export.py}, rebuilds a
+machine-readable summary from the three certificates and compares it with
+the committed file.
+
+From the paper directory,
+\begin{center}
+\small\ttfamily
+make check
+\end{center}
+runs these four programs (the target \texttt{evidence}), then lints and
+builds the manuscript and fails on any LaTeX warning.  The three checkers
+end with the lines
+\begin{center}
+\small\ttfamily
+\begin{tabular}{@{}l@{}}
+CHECK OK (NO\_MATCH)\\
+CHECK OK (EXACTLY\_SIX\_REDUCED\_NODES)\\
+CHECK OK (DETERMINANTAL\_PRESENTATION\_CONFIRMED)
+\end{tabular}
+\end{center}
+and the export comparison ends with \texttt{PASS}.  Here \texttt{NO\_MATCH} records that no
+\(G\)-invariant conference triangle cubic lies on the chordal line, not a
+failed check.
+The execution is replay evidence for Proposition
+\ref{prop:paper-ii-placement}, not a premise of the classification theorem.
+In particular, it substitutes for none of Lemma
+\ref{lem:hankel-singular-locus}, Proposition~\ref{prop:special-orbit},
+Lemma~\ref{lem:six-point-alignment-recognition},
+Theorem~\ref{thm:conference-saturation}, or Proposition
+\ref{prop:extension-line}.
+
 \section*{AI assistance disclosure}
 
 This project was developed with extensive assistance from OpenAI Codex and
@@ -1775,24 +1876,30 @@ J.~Rauschning and P.~Slodowy,
 T.~Rudd,
 \newblock Quadratic Trade Rigidity and Cubic Orientation in Conic Matching
 Quotients,
-\newblock preprint (2026).
+\newblock preprint (2026), doi:10.5281/zenodo.21682217.
 
 \bibitem{RuddRigidity2026}
 T.~Rudd,
 \newblock Reconstructing the Clebsch Code from Its Deep-Hole Syndrome Locus,
-\newblock preprint (2026).
+\newblock preprint (2026), doi:10.5281/zenodo.21652792.
 
 \bibitem{RuddPassages2026}
 T.~Rudd,
 \newblock The Clebsch Cubic: Hitchin's Icosahedral Double Cover and
   Conference-Matrix Rigidity,
-\newblock preprint (2026).
+\newblock preprint (2026), doi:10.5281/zenodo.21682515.
 
 \bibitem{RuddPassant2026}
 T.~Rudd,
 \newblock Reconstructing \(\operatorname{PG}(2,13)\), its conic, and polarity
 from the minimum words of a binary conic code,
-\newblock preprint (2026).
+\newblock preprint (2026), doi:10.5281/zenodo.21783970.
+
+\bibitem{Taylor1977}
+D.~E. Taylor,
+\newblock Regular 2-graphs,
+\newblock \emph{Proceedings of the London Mathematical Society (3)}
+\textbf{35} (1977), 257--274.
 
 \end{thebibliography}
 
