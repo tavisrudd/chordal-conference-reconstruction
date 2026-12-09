@@ -42,7 +42,7 @@
 \title{Chordal and Conference Cubics:\\
 Reconstruction and a Residual \(C_2\)-Torsor}
 \author{Tavis Rudd}
-\date{November 2026}
+\date{December 2026}
 
 \begin{document}
 \maketitle
@@ -145,10 +145,27 @@ unmarked chordal geometry has the larger
 automorphism group \(\PGL_2\) \cite[\S5]{CheltsovEtAl2025Chordal}.
 Conference switching follows Goethals--Seidel
 \cite[\S\S1--3]{GoethalsSeidel1967}, and the order-six switching class is
-classical \cite{BMS1979}.  Gillespie studies coherent and incoherent four-set
+classical \cite{BMS1979}.  A representative of this class is the
+zero-energy jammed state of the discrete social-balance model of Marvel,
+Strogatz and Kleinberg \cite{MarvelStrogatzKleinberg2009}; its positive edges
+form a five-cycle.  Gillespie studies coherent and incoherent four-set
 counts for regular two-graphs \cite[\S4.1]{GillespieTwoGraph}, while the
 fourth-power equality criterion for conference Seidel matrices appears in
 Iranmanesh--Askari Farsangi \cite[Theorem~2.4]{IranmaneshFarsangi2015}.
+The six-axis carrier is classical in icosahedral form.  Rauschning and
+Slodowy realize the rational six-dimensional \(A_5\)-module on
+inversion-odd functions on a class \(C\) of twelve elements of order
+five.  Their adjacency operator \(\Delta\), which sums over the five
+\(g'\in C\) with \(gg'\) of order three, commutes with \(A_5\) and
+satisfies \(\Delta^2=5\); its two eigenspaces are the Galois-conjugate
+three-dimensional representations, also exchanged by an outer
+automorphism \cite[\S2, pp.~688--689]{RauschningSlodowy2002}.  In a basis
+of one element from each inverse pair, \(\Delta\) is a normalized
+order-six symmetric conference matrix.  Transport to the other class by
+\(g\mapsto g^2\) commutes with \(A_5\) and squares to \(5\), so it is
+\(\pm\Delta\); one matrix entry shows that it is \(-\Delta\).  The
+unmarked exchange \(B\leftrightarrow-B\) of the two golden eigenspaces is
+therefore classical in characteristic zero.
 Lemma~\ref{lem:six-point-alignment-recognition} gives the direct order-six
 defect count used here.  Our claims concern the marked compatibility,
 normalization, exact information loss, and the root--weight residue obtained
@@ -1476,9 +1493,14 @@ and the top map is equivariant and bijective, so the square is Cartesian.
 
 The lattice theorem and the modular extension theorem are classical in
 nearby but separate forms: Chapman treats the skew/imaginary conference
-analogue, while Bleher records the relevant uniserial block modules.  The
-role of Theorem~\ref{thm:global-negation-frobenius} is their composition with the
-choice of conference sign reconstructed in this paper.
+analogue, while Bleher records the relevant uniserial block modules.  In
+characteristic zero, the exchange of the two golden eigenspaces by
+\(B\mapsto-B\), by squaring and by the outer automorphism is already
+present in Rauschning--Slodowy's construction
+\cite[\S2]{RauschningSlodowy2002}; Theorem~\ref{thm:global-negation-frobenius}
+records its reduction to the binary heart.  Its role is the composition
+of these classical ingredients with the choice of conference sign
+reconstructed in this paper.
 
 \section{Residual Frobenius markings}
 \label{sec:residual-markings}
@@ -1732,10 +1754,22 @@ Seidel matrix},
 \newblock \emph{Journal of Applied Mathematics and Informatics} \textbf{33}
 (2015), 627--633, doi:10.14317/jami.2015.627.
 
+\bibitem{MarvelStrogatzKleinberg2009}
+S.~A. Marvel, S.~H. Strogatz and J.~M. Kleinberg,
+\newblock Energy landscape of social balance,
+\newblock \emph{Physical Review Letters} \textbf{103} (2009), 198701,
+doi:10.1103/PhysRevLett.103.198701.
+
 \bibitem{PinardinZhang2025}
 A.~Pinardin and Z.~Zhang,
 \newblock \(A_5\)-equivariant geometry of quadric threefolds,
 \newblock preprint (2025), arXiv:2508.11496v1.
+
+\bibitem{RauschningSlodowy2002}
+J.~Rauschning and P.~Slodowy,
+\newblock An aspect of icosahedral symmetry,
+\newblock \emph{Canadian Mathematical Bulletin} \textbf{45} (2002),
+686--696, doi:10.4153/CMB-2002-061-6.
 
 \bibitem{RuddFactorization2026}
 T.~Rudd,
