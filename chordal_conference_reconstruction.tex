@@ -1454,19 +1454,31 @@ We close with four problems.
   paper/.style={draw,rounded corners=1.5pt,fill=black!2,align=center,
     font=\footnotesize,text width=30mm,inner sep=2.5pt,minimum height=9mm},
   active/.style={paper,very thick,fill=black!12},
-  carrier/.style={draw,circle,align=center,font=\footnotesize,inner sep=1.5pt}]
+  carrier/.style={draw,circle,align=center,font=\footnotesize,inner sep=1.5pt},
+  spoke/.style={font=\scriptsize,text=black!80,fill=white,inner sep=1pt,align=center}]
 \node[carrier] (c) at (0,0) {six points\\\(\Omega\), \(A_5\)};
-\node[paper] (p1) at (90:3.3) {\textbf{I}\\deep-hole conic\\over \(\F_{11}\)};
-\node[paper] (p2) at (30:3.6) {\textbf{II}\\matching cubic\\over \(\F_7,\F_{11}\)};
-\node[paper] (p3) at (-30:3.6) {\textbf{III}\\Hitchin cover\\conference cubic};
-\node[paper] (p4) at (-90:3.3) {\textbf{IV}\\conic of\\\(\mathrm{PG}(2,13)\)};
-\node[active] (p5) at (-150:3.6) {\textbf{V}\\chordal and\\conference cubics};
-\node[paper] (p6) at (150:3.6) {\textbf{VI}\\the pencil\\over \(X_0(3)\)};
-\draw (p1)--(p2)--(p3)--(p4)--(p5)--(p6)--(p1);
-\foreach \n in {p1,p2,p3,p4,p5,p6} \draw[black!55] (c)--(\n);
+\node[paper] (p1) at (90:3.6) {\textbf{I}\\deep-hole conic\\over \(\F_{11}\)};
+\node[paper] (p2) at (30:4.0) {\textbf{II}\\matching cubic\\over \(\F_7,\F_{11}\)};
+\node[paper] (p3) at (-30:4.0) {\textbf{III}\\Hitchin cover\\conference cubic};
+\node[paper] (p4) at (-90:3.6) {\textbf{IV}\\conic of\\\(\mathrm{PG}(2,13)\)};
+\node[active] (p5) at (-150:4.0) {\textbf{V}\\chordal and\\conference cubics};
+\node[paper] (p6) at (150:4.0) {\textbf{VI}\\the pencil\\over \(X_0(3)\)};
+\draw[black!55] (c)--node[spoke]{\(z=0\)}(p1);
+\draw[black!55] (c)--node[spoke]{Klein mod \(11\)}(p2);
+\draw[black!55] (c)--node[spoke]{\(z=0\)}(p3);
+\draw[black!55,dashed] (c)--node[spoke]{sign torsor\\vs.\ \(\F_8\)}(p4);
+\draw[black!55] (c)--node[spoke]{\(z=5\)}(p5);
+\draw[black!55] (c)--node[spoke]{all \(z\); Fermat,\\Klein at CM}(p6);
 \end{tikzpicture}
 \caption{Programme map. The six papers around their common carrier, the six
-points of \(\PP^1(\F_5)\) with the action of \(A_5\); this paper is shaded. The
+points of \(\PP^1(\F_5)\) with the action of \(A_5\); this paper is shaded.
+Each spoke names the member of the pencil of \(A_5\)-invariant cubic threefolds
+that the paper meets, by its coordinate \(z\) on the modular curve \(X_0(3)\)
+that parametrizes the pencil: \(z=0\) is the conference cubic, \(z=5\) the
+chordal pair, and the Fermat and Klein cubics lie at complex-multiplication
+points. Paper~II meets Klein's member through its reduction modulo a prime
+above \(11\). The dashed spoke marks Paper~IV, an independent branch: only the sign
+torsor and Paper~IV's \(\F_8\) Frobenius-orbit marking are compared. The
 diagram records shared objects, not proof dependencies.}
 \label{fig:programme-map}
 \end{figure}
