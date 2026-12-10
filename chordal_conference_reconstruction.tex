@@ -1443,7 +1443,8 @@ We close with four problems.
 {\scriptsize II}  & beneath it, paired chords turn true;\\
 {\scriptsize III} & through paired veils, the two sheets exchange;\\
 {\scriptsize IV}  & from bare, whispered words, a plane rises;\\
-{\scriptsize V}   & \textbf{beneath one form, two shadows, a hidden twist between.}
+{\scriptsize V}   & \textbf{beneath one form, two shadows, a hidden twist between;}\\
+{\scriptsize VI}  & in one line of forms, every shadow comes to rest.
 \end{tabular}
 \end{center}
 
@@ -1461,25 +1462,29 @@ We close with four problems.
 \node[paper]   (p2) at (0,0.35) {\textbf{II}\\matching-quotient\\cubic moment};
 \node[paper]   (p3) at (0,-1.2) {\textbf{III}\\incidence cover\\conference cubic};
 \node[active]  (p5) at (5.5,0.35) {\textbf{V}\\icosahedral\\cubic pencil};
+\node[paper]   (p6) at (5.5,2.3) {\textbf{VI}\\equivariant Pfaffian\\presentations};
 \node[package] (gold) at (10.6,0.35) {six points and \(A_5\)\\from the conference cubic\\or the chordal pair};
 \node[paper]   (p4) at (0,-3.6) {\textbf{IV}\\minimum-word pairs};
 \node[package] (plane) at (5.5,-3.6) {marked conic plane and polarity\\with an \(\F_8\)-marking};
 \draw[->] (p1.east) -- ([yshift=3mm]p5.west);
 \draw[->] (p2.east) -- (p5.west);
 \draw[->] (p3.east) -- ([yshift=-3mm]p5.west);
+\draw[->] (p5.north) -- (p6.south);
 \draw[->,thick] (p5.east) -- (gold.west);
 \draw[->,thick] (p4.east) -- (plane.west);
 \end{tikzpicture}
 \caption{Programme map.  Papers~I and~III produce the conference cubic, and
 Paper~II a chordal cubic, as members of the pencil studied in Paper~V; the
-right arrow is the reconstruction theorem of Paper~V.  The lower arrow is
-Paper~IV's independent minimum-word reconstruction.  Only the sign torsor
-with its \(\F_4\)-description and Paper~IV's \(\F_8\) Frobenius-orbit marking
-are compared across the two branches.}
+right arrow is the reconstruction theorem of Paper~V, and the upper arrow
+leads to Paper~VI, which presents every member of the pencil as the Pfaffian
+of an equivariant skew matrix.  The lower arrow is Paper~IV's independent
+minimum-word reconstruction.  Only the sign torsor with its
+\(\F_4\)-description and Paper~IV's \(\F_8\) Frobenius-orbit marking are
+compared across the two branches.  This paper is shaded.}
 \label{fig:programme-map}
 \end{figure}
 
-The five papers are logically independent; the map records thematic
+The six papers are logically independent; the map records thematic
 relations, not proof dependencies.  No statement of the numbered sections
 above uses a companion paper.
 
@@ -1518,6 +1523,13 @@ Proposition~\ref{prop:commutator-heart}: a simple \(\F_qG\)-module that
 splits over the algebraic closure into \(k\) nonisomorphic Frobenius
 conjugates has commutant \(\F_{q^k}\).  The two examples share this
 mechanism and nothing else; no map between them is asserted.
+
+Paper~VI, \emph{Equivariant Pfaffian Presentations of the Icosahedral Cubic Pencil}
+\cite{RuddPencil2026}, proves that every member of the pencil is the
+Pfaffian of a skew matrix of linear forms equivariant for the binary
+icosahedral group, and that a smooth member has exactly three such
+presentations.  It identifies the choice of one chordal cubic with the choice
+of an embedding of the binary icosahedral group in \(\mathrm{SL}_2\).
 
 \appendix
 \section{Verification and trust boundary}
@@ -1763,6 +1775,11 @@ T.~Rudd,
 \newblock Reconstructing \(\operatorname{PG}(2,13)\), its conic, and polarity
 from the minimum words of a binary conic code,
 \newblock preprint (2026), doi:10.5281/zenodo.21783970.
+
+\bibitem{RuddPencil2026}
+T.~Rudd,
+\newblock Equivariant Pfaffian Presentations of the Icosahedral Cubic Pencil,
+\newblock preprint (2026), doi:10.5281/zenodo.25031479.
 
 \bibitem{Taylor1977}
 D.~E. Taylor,
