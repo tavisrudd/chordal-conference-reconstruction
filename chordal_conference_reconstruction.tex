@@ -1450,37 +1450,24 @@ We close with four problems.
 
 \begin{figure}[H]
 \centering
-\begin{tikzpicture}[
-  x=1cm,y=1cm,>=Latex,
-  paper/.style={draw,rounded corners=1.5pt,fill=black!2,
-    align=center,font=\footnotesize,minimum height=9mm,text width=34mm,
-    inner sep=2.5pt},
+\begin{tikzpicture}[x=1cm,y=1cm,
+  paper/.style={draw,rounded corners=1.5pt,fill=black!2,align=center,
+    font=\footnotesize,text width=30mm,inner sep=2.5pt,minimum height=9mm},
   active/.style={paper,very thick,fill=black!12},
-  package/.style={paper,text width=48mm}
-]
-\node[paper]   (p1) at (0,1.9) {\textbf{I}\\deep-hole\\conference cubic};
-\node[paper]   (p2) at (0,0.35) {\textbf{II}\\matching-quotient\\cubic moment};
-\node[paper]   (p3) at (0,-1.2) {\textbf{III}\\incidence cover\\conference cubic};
-\node[active]  (p5) at (5.5,0.35) {\textbf{V}\\icosahedral\\cubic pencil};
-\node[paper]   (p6) at (5.5,2.3) {\textbf{VI}\\equivariant Pfaffian\\presentations};
-\node[package] (gold) at (10.6,0.35) {six points and \(A_5\)\\from the conference cubic\\or the chordal pair};
-\node[paper]   (p4) at (0,-3.6) {\textbf{IV}\\minimum-word pairs};
-\node[package] (plane) at (5.5,-3.6) {marked conic plane and polarity\\with an \(\F_8\)-marking};
-\draw[->] (p1.east) -- ([yshift=3mm]p5.west);
-\draw[->] (p2.east) -- (p5.west);
-\draw[->] (p3.east) -- ([yshift=-3mm]p5.west);
-\draw[->] (p5.north) -- (p6.south);
-\draw[->,thick] (p5.east) -- (gold.west);
-\draw[->,thick] (p4.east) -- (plane.west);
+  carrier/.style={draw,circle,align=center,font=\footnotesize,inner sep=1.5pt}]
+\node[carrier] (c) at (0,0) {six points\\\(\Omega\), \(A_5\)};
+\node[paper] (p1) at (90:3.3) {\textbf{I}\\deep-hole conic\\over \(\F_{11}\)};
+\node[paper] (p2) at (30:3.6) {\textbf{II}\\matching cubic\\over \(\F_7,\F_{11}\)};
+\node[paper] (p3) at (-30:3.6) {\textbf{III}\\Hitchin cover\\conference cubic};
+\node[paper] (p4) at (-90:3.3) {\textbf{IV}\\conic of\\\(\mathrm{PG}(2,13)\)};
+\node[active] (p5) at (-150:3.6) {\textbf{V}\\chordal and\\conference cubics};
+\node[paper] (p6) at (150:3.6) {\textbf{VI}\\the pencil\\over \(X_0(3)\)};
+\draw (p1)--(p2)--(p3)--(p4)--(p5)--(p6)--(p1);
+\foreach \n in {p1,p2,p3,p4,p5,p6} \draw[black!55] (c)--(\n);
 \end{tikzpicture}
-\caption{Programme map.  Papers~I and~III produce the conference cubic, and
-Paper~II a chordal cubic, as members of the pencil studied in Paper~V; the
-right arrow is the reconstruction theorem of Paper~V, and the upper arrow
-leads to Paper~VI, which presents every member of the pencil as the Pfaffian
-of an equivariant skew matrix.  The lower arrow is Paper~IV's independent
-minimum-word reconstruction.  Only the sign torsor with its
-\(\F_4\)-description and Paper~IV's \(\F_8\) Frobenius-orbit marking are
-compared across the two branches.  This paper is shaded.}
+\caption{Programme map. The six papers around their common carrier, the six
+points of \(\PP^1(\F_5)\) with the action of \(A_5\); this paper is shaded. The
+diagram records shared objects, not proof dependencies.}
 \label{fig:programme-map}
 \end{figure}
 
