@@ -4,11 +4,25 @@
 
 Tavis Rudd · December 2026
 
-[Manuscript (PDF)](chordal_conference_reconstruction.pdf) · [TeX source](chordal_conference_reconstruction.tex) · [Verification guide](verification/README.md)
+[Manuscript (PDF)](chordal_conference_reconstruction.pdf) · [TeX source](chordal_conference_reconstruction.tex) · [Verification guide](verification/README.md) · [Visual companion (PDF)](visual_proof/guide.pdf)
 
 **We prove that the A₅-invariant cubic forms on six points are spanned by the Segre cubic s = Σ x_ω³ and the triangle cubic c of the invariant conference two-graph, that the chordal members of this pencil are exactly 5s ± 3√5·c, and that the conference cubic, or the pair of chordal cubics, reconstructs the six points and the group, while one chordal cubic does not.**
 
 Here A₅ acts transitively on a six-element set Ω, and the forms live on the five-dimensional module A of vectors of coordinate sum zero over a field of characteristic other than 2, 3 and 5. The chordal members, the cubics singular along a rational normal quartic, were found over ℂ by Pinardin and Zhang. The mechanism is the golden idempotent (I + S/√5)/2 of the conference matrix S: the chordal cubics are the determinants of the frame operators of the six icosahedral axes in the two eigenspaces of S, and c is the determinant of the cross frame between them. The conference cubic, whose singular points are six nodes, has automorphism group S₅ and determines the six points, the group and the pencil; so does the pair of chordal cubics, but not a single one, and the choice between the two is a choice of √5 twisted by the sign of the two-graph, a residual C₂-torsor. In characteristic zero the singular members of the pencil are s, c, the two chordal members and two members with five A₂-singularities; this last statement rests on a Gröbner-basis computation.
+
+## Visual companion
+
+Golden frame determinants, the chordal cubics and the conference cubic. Read the [print guide](visual_proof/guide.pdf) or the [interactive edition](visual_proof/interactive.html). For offline use, download the interactive HTML file and open it in a browser. `make -C visual_proof check` verifies these files.
+
+[![Cover. Six axes split into two golden eigenspaces.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
+
+[![Plate 1. A conference matrix splits six coordinates into complementary three-dimensional spaces.](visual_proof/pages/page-2.png)](visual_proof/guide.pdf)
+
+[![Plate 2. A frame determinant expands into squared volumes of projected triples.](visual_proof/pages/page-3.png)](visual_proof/guide.pdf)
+
+[![Plate 3. Rank of the frame matrix identifies a singular quartic.](visual_proof/pages/page-4.png)](visual_proof/guide.pdf)
+
+[![Plate 4. The cross-frame determinant has six isolated singular points.](visual_proof/pages/page-5.png)](visual_proof/guide.pdf)
 
 ## Method
 

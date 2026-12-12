@@ -1,5 +1,5 @@
 {
-  "content_sha256": "693b1d72006827ecd1e71c0744b1f7a4ace6465975c728dc92f7814816a5e2d5",
+  "content_sha256": "0bd754247ea3b00310489f78acc18e481eded190525302d0e4e106c4ba5810e4",
   "excluded_path_count": 0,
   "excluded_release_outputs": [],
   "excluded_symlinks": [],
@@ -69,17 +69,17 @@
       "mode": "100644",
       "path": "PROVENANCE.md",
       "role": "provenance",
-      "sha256": "843ae33ca2023076cf54dbfa28699e16933831de3c57b877cb4458a758fc44bd",
+      "sha256": "96a6604cd9f85c5021f90189c1aaf34d65eaa46d639d7ff7da81c919e5e18e38",
       "source_blob": null
     },
     {
-      "bytes": 9416,
+      "bytes": 10468,
       "mode": "100644",
       "path": "README.md",
       "rewrites": [],
       "role": "support",
-      "sha256": "41551e65aecdfb4f9bf6e81599943c51f33522219d8537d3dc7d11c07d88a316",
-      "source_blob": "2a6cc2611cb1b254b69d8ac770b5f292c689b959"
+      "sha256": "beb5d9fa82cbe0853a9f7ea77e504aaf6154d9dc89ee2ded31d7df98c02851ff",
+      "source_blob": "b8a02a84388ce12bdcfe207d4bc94dfc806a10b1"
     },
     {
       "bytes": 206474,
@@ -359,6 +359,96 @@
       "role": "verification",
       "sha256": "22aef460169f5268819ac8b7048840a70be74caab341de09026dfe2375380a35",
       "source_blob": "70478d0d318f54a6ebb796df08cd0670f09dc6d6"
+    },
+    {
+      "bytes": 154,
+      "mode": "100644",
+      "path": "visual_proof/Makefile",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "a68fbae41fbc32e3ce7927223ef116c0f6fab0349e95c1c97954bf601c81389f",
+      "source_blob": "c5598817efe4bb181439f209b5d60717432bf6fa"
+    },
+    {
+      "bytes": 4266,
+      "mode": "100644",
+      "path": "visual_proof/build.py",
+      "rewrites": [],
+      "role": "verification",
+      "sha256": "8b94748f47b357144db228b36cc5e55e0c1774bed74940c22b690473136e2a47",
+      "source_blob": "cbad9918a2a988d3ce2aaf52e20b88d398f33e07"
+    },
+    {
+      "bytes": 86225,
+      "mode": "100644",
+      "path": "visual_proof/guide.pdf",
+      "rewrites": [],
+      "role": "release-output",
+      "sha256": "69cede0cae6f8a70b141ccd2a02c67df6b370283f15268839e901445cd13f6bd",
+      "source_blob": "a27dc24fb144730904e4b0af4a5f579ccd2adf67"
+    },
+    {
+      "bytes": 1187678,
+      "mode": "100644",
+      "path": "visual_proof/interactive.html",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "3a73953c139c72a0ac739b3bff5dbd8c8fcaeb54dfb8ecbce663b2233845a62f",
+      "source_blob": "650417be4509ec0015a13f0cca30d4f63ce9f0d4"
+    },
+    {
+      "bytes": 190411,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-1.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "cce7cd3c70778963ed0b556a3674283bb63757bd0db3d7f0488234b63d9e273a",
+      "source_blob": "dba81ff614487c102a77879b8c377723ac2b615a"
+    },
+    {
+      "bytes": 341925,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-2.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "61bb184d0c100dcb4fd4240c2b2b2b35857135ad08cf05d4f51b10d823ab103d",
+      "source_blob": "88d80b2fbe3bb027668fa82be15497731ebf963b"
+    },
+    {
+      "bytes": 359595,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-3.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "6b1f2c3f7d5f3774484de64a99c984d77bd4cfe7eb811a678e73155aacc7496e",
+      "source_blob": "ed3fdd8b7af04cfa2a44cfd6b5725efe25e1553a"
+    },
+    {
+      "bytes": 386775,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-4.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "c5401fe692233216571de877fa9e22f2783b24cdae261e08ad7ce17354b4590d",
+      "source_blob": "fa273004492bdde32eb21783f946c9cf2d47ce59"
+    },
+    {
+      "bytes": 337426,
+      "mode": "100644",
+      "path": "visual_proof/pages/page-5.png",
+      "rewrites": [],
+      "role": "figure",
+      "sha256": "7f8ebb712b51cc89db13cc78903fa87a44f8f98313a21b72d182a7da23930d31",
+      "source_blob": "3e8bf56cabac12d471e8b96b1a25871b0820ae8f"
+    },
+    {
+      "bytes": 832,
+      "mode": "100644",
+      "path": "visual_proof/tools.nix",
+      "rewrites": [],
+      "role": "support",
+      "sha256": "bd1360a13a166d499d54d4beae399e68431013713efba5d67d1fc5a78b9cc48b",
+      "source_blob": "e25616e1e07081c50a78379f8e63e7ba5e5f149f"
     }
   ],
   "github": "tavisrudd/chordal-conference-reconstruction",
