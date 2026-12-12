@@ -12,7 +12,7 @@ Here A₅ acts transitively on a six-element set Ω, and the forms live on the f
 
 ## Visual companion
 
-Golden frame determinants, the chordal cubics and the conference cubic. Read the [print guide](visual_proof/guide.pdf) or the [interactive edition](visual_proof/interactive.html). For offline use, download the interactive HTML file and open it in a browser. `make -C visual_proof check` verifies these files.
+Golden frame determinants, the chordal cubics and the conference cubic. Read the [print guide](visual_proof/guide.pdf).
 
 [![Cover. Six axes split into two golden eigenspaces.](visual_proof/pages/page-1.png)](visual_proof/guide.pdf)
 
