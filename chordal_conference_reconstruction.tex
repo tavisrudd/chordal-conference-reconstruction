@@ -40,6 +40,8 @@
 \newcommand{\adj}{\operatorname{adj}}
 \newcommand{\rk}{\operatorname{rank}}
 
+\input{reader-annotations}
+
 \title{Chordal and Conference Cubics:\\
 Golden Frame Determinants of the Icosahedral Pencil}
 \author{Tavis Rudd}
@@ -78,9 +80,9 @@ icosahedral group; two-graph; root lattice.
 14L30, 05B20, 05E30, 20C20, 11H06.
 
 \section{Introduction}
-\label{sec:introduction}
+\label{sec:introduction}\ReaderFocus{thm:pencil}
 
-\subsection{The pencil}
+\subsection{The pencil}\label{subsec-1.1}
 
 Let \(K\) be a field of characteristic other than \(2\), \(3\) and \(5\), with
 algebraic closure \(\Kbar\).  Let \(\Omega\) be a set of six elements and
@@ -129,7 +131,7 @@ With the notation above:
   \([\one_I-\one_{\Omega\setminus I}]\), \(|I|=3\).  The singular points of
   \(\{c_S=0\}\) are the six ordinary nodes \(p_\omega\).
 \end{enumerate}
-\end{theorem}
+\end{theorem}\uses{lem:conference-pair, lem:triangle-cubic, thm:frame-determinant, prop:conference-nodes}\ReaderCites{PinardinZhang2025}\ReaderPlate{3}\ReaderInteractive{pencil}
 
 Over \(\mathbf C\) the pencil and its two chordal members are due to
 Pinardin and Zhang \cite[\S6.2, (6.3)--(6.4)]{PinardinZhang2025}.  Part~(a),
@@ -178,7 +180,7 @@ Let \(r\in\Kbar\) with \(r^2=5\), and put
    c_S=\tfrac1{6r}\,(h_r-h_{-r}).
   \]
 \end{enumerate}
-\end{theorem}
+\end{theorem}\uses{lem:conference-pair, lem:triangle-cubic}\ReaderPlate{2}\ReaderInteractive{volumes}
 
 In a real embedding of \(\Q(\sqrt5)\) the six lines spanned by the
 \(v_\omega\) are the six axes through opposite vertices of a regular
@@ -210,7 +212,7 @@ Work over \(\Kbar\).
   and the subgroup preserving their union is \(N\).  Hence the unordered pair
   of chordal cubics determines \(G\), the frame points, and the pencil.
 \end{enumerate}
-\end{theorem}
+\end{theorem}\uses{prop:conference-nodes, lem:triangle-cubic, lem:conference-pair, thm:frame-determinant, thm:pencil}\ReaderCites{CTZ2025, CheltsovEtAl2025Chordal}
 
 In characteristic zero the automorphism group in~(a) was found by Cheltsov,
 Tschinkel and Zhang \cite[Proposition~7.3(8)]{CTZ2025} by enumerating
@@ -233,7 +235,7 @@ discriminant vanishes on the pencil to orders \(10\), \(6\), \(22\), \(22\),
 statement rests on a Gr\"obner-basis computation; the other results of the
 paper do not use a computation.
 
-\subsection{Strategy}
+\subsection{Strategy}\label{subsec-1.2}
 
 Everything follows from \(S^2=5I\).  It makes
 \(P_r=\tfrac12(I+r^{-1}S)\) a symmetric idempotent of rank three whose
@@ -256,8 +258,9 @@ are independent.  The reconstruction theorem follows because the six nodes
 form a projective frame, and the stabilizer of the chordal pair normalizes
 \(G\).
 
-\subsection{Two results on the conference matrix}
+\subsection{Two results on the conference matrix}\label{subsec-1.3}
 
+\ReaderScope{par:aligned-overview}{Aligned four-sets for general Seidel matrices}%
 Two further results concern the conference matrix itself.  For a Seidel
 matrix \(S\) of any order \(n\), call a four-set \emph{aligned} when
 \(\sigma_S\) is constant on its four triples, and let
@@ -269,6 +272,7 @@ matrix \(S\) of any order \(n\), call a four-set \emph{aligned} when
 (Lemma~\ref{lem:aligned-four-sets}).  At \(n=6\) the correction term
 vanishes: a two-graph on six points has no aligned four-set exactly when
 \(S^2=5I\).
+\ReaderScopeEnd %
 
 Secondly, for a symmetric conference matrix \(S\) of order \(n\), the
 operator \(\varphi_S=(I+S)/2\) satisfies
@@ -283,7 +287,7 @@ On that submodule, \(S\mapsto-S\) and the outer coset act by the Frobenius of
 \(\F_4\) (Propositions~\ref{prop:commutator-heart}
 and~\ref{prop:global-negation-frobenius}).
 
-\subsection{Earlier work}
+\subsection{Earlier work}\label{subsec-1.4}
 
 The pencil of \(A_5\)-invariant cubics on the irreducible five-dimensional
 representation, its two chordal members, the twelve-point orbits on their
@@ -326,6 +330,7 @@ count without regularity, and its equality case is the fourth-power case of
 the eigenvalue bound of Iranmanesh and Askari Farsangi
 \cite[Theorem~2.4]{IranmaneshFarsangi2015}.
 
+\ReaderScope{par:golden-earlier-work}{Earlier work on icosahedral modules}%
 For \(n=6\), the stability of \(D_6\) and \(D_6^\vee\) under the golden
 ratio, and its failure for \(\Z^6\), are the standard facts that the
 face-centred and body-centred icosahedral modules are \(\Z[\tau]\)-modules
@@ -336,11 +341,12 @@ setting is discussed in \cite{HaemersParsaeiMajd2022}.  We have not found
 the statement for symmetric conference matrices of general order, or the
 description of \(D_6^\vee/2D_6^\vee\) as an \(\F_4A_5\)-module; the
 uniserial modules involved are recorded by Bleher \cite[\S3.3]{Bleher2002}.
+\ReaderScopeEnd %
 
 \section{Six points and the conference two-graph}
-\label{sec:two-graphs}
+\label{sec:two-graphs}\ReaderFocus{lem:conference-pair}
 
-\subsection{Conventions}
+\subsection{Conventions}\label{subsec-2.1}
 
 Throughout, \(e_\omega\) is the standard basis of \(K^{\Omega}\),
 \(\one=\sum_\omega e_\omega\), the dot denotes the standard bilinear form,
@@ -384,7 +390,7 @@ zero in a characteristic prime to \(|G|\).
   transitively by \(\Sym(\Omega)\).  The stabilizer of \([S]\) is \(G\), and
   \(\{\pi:\pi[S]=[\pm S]\}=N\).
 \end{enumerate}
-\end{lemma}
+\end{lemma}\ReaderPlate{1}\ReaderInteractive{signs}
 
 \begin{proof}
 (i) \(\operatorname{PGL}_2(5)\) is sharply three-transitive on
@@ -436,7 +442,7 @@ with \(P_gSP_g^{-1}=D_gSD_g\); then
 is a signed permutation matrix commuting with \(S\), determined up to sign.
 We call \(\tilde g\) a \emph{signed lift} of \(g\).
 
-\subsection{Aligned four-sets}
+\subsection{Aligned four-sets}\label{subsec-2.2}
 
 \begin{lemma}[Aligned four-sets]
 \label{lem:aligned-four-sets}
@@ -455,7 +461,7 @@ constant.  Then
 Consequently \(a\ge n(n-1)(n-2)(n-6)/96\), with equality if and only if
 \(S^2=(n-1)I\).  For \(n=6\): a two-graph on six points has no aligned
 four-set if and only if \(S^2=5I\).
-\end{lemma}
+\end{lemma}\ReaderPlate{1}\ReaderInteractive{balance}
 
 \begin{proof}
 Expanding the square,
@@ -489,9 +495,9 @@ two-graphs are those with no aligned four-set.  By
 Lemma~\ref{lem:conference-pair}, \([S]\) and \([-S]\) are the two
 \(G\)-invariant two-graphs with this property.
 
-\subsection{The triangle cubic}
+\subsection{The triangle cubic}\label{subsec-2.3}
 
-\begin{lemma}
+\begin{lemma}[The triangle cubic]
 \label{lem:triangle-cubic}
 Let \(S\) be a conference matrix on \(\Omega\).
 \begin{enumerate}[label=\textup{(\roman*)},leftmargin=2.4em]
@@ -504,7 +510,7 @@ Let \(S\) be a conference matrix on \(\Omega\).
 \item \(c_{DSD}=c_S\), \(c_{-S}=-c_S\), \(\pi c_S=c_{\pi S}\) for every
   permutation \(\pi\), and \(s\ne0\).
 \end{enumerate}
-\end{lemma}
+\end{lemma}\ReaderPlate{1}\ReaderInteractive{signs}
 
 \begin{proof}
 (i) The coefficients of \(t\), \(t^2\) and \(t^3\) in
@@ -527,7 +533,7 @@ The coefficient of \(x_\alpha^3\) in \(e_1q\) is that of \(x_\alpha^2\) in
 \end{proof}
 
 \section{The golden idempotent}
-\label{sec:golden}
+\label{sec:golden}\ReaderPartOf{thm:frame-determinant}\ReaderFocus{thm:frame-determinant}
 
 Fix \(r\in\Kbar\) with \(r^2=5\) and write \(P=P_r\), \(P'=P_{-r}\),
 \(W=W_r\), \(W'=W_{-r}\), \(v_\omega=Pe_\omega\) and
@@ -671,7 +677,7 @@ because \(P_r\) is a real orthogonal projector; so \(R_r\) has no point over
 \end{remark}
 
 \section{The pencil}
-\label{sec:pencil}
+\label{sec:pencil}\ReaderPartOf{thm:pencil}\ReaderFocus{prop:singular-members}
 
 \begin{proof}[Proof of Theorem~\ref{thm:pencil}\textup{(a)}]
 The character of \(\Sym^3A^*\) is
@@ -748,7 +754,7 @@ summand of \(\operatorname{Hom}(W_{-r},W_r)\), and \(c_S\) is the
 determinant restricted to it.  The quadric \(\sum_\omega x_\omega^2=0\),
 which contains \(R_r\) by Proposition~\ref{prop:twelve-points}(i), is the
 unique \(G\)-invariant quadric, the threefold of \cite[(1.2)]{PinardinZhang2025}.
-\end{remark}
+\end{remark}\ReaderCites{Klein1888, PinardinZhang2025}
 
 \begin{proof}[Proof of Theorem~\ref{thm:pencil}\textup{(c)}, Segre cubic]
 A point \([x]\) of \(\PP(A)\) is singular on \(\{s=0\}\) exactly when the
@@ -764,10 +770,10 @@ proportional to \(x\).  The node is ordinary.
 The conference half of~(c) is the content of the next proposition.
 
 \begin{proposition}[The six nodes]
-\label{prop:conference-nodes}
+\label{prop:conference-nodes}\ReaderPartOf{thm:pencil}
 The singular points of \(\{c_S=0\}\subset\PP(A_{\Kbar})\) are exactly the
 six frame points \(p_\omega\), and each is an ordinary node.
-\end{proposition}
+\end{proposition}\uses{thm:frame-determinant}\ReaderPlate{4}
 
 \begin{proof}
 We work in \(\PP(\Kbar^{\Omega}/\Kbar\one)\) with the cubic \(\hat c_S\),
@@ -859,7 +865,7 @@ The proposition identifies the six rank-one points of the classical
 determinantal presentation \cite[\S3]{Dolgachev2016Segre} for this cubic and
 gives the two three-dimensional spaces as the eigenspaces of \(S\).
 
-\subsection{Singular members in characteristic zero}
+\subsection{Singular members in characteristic zero}\label{subsec-4.1}
 
 \begin{proposition}[Singular members]
 \label{prop:singular-members}
@@ -878,7 +884,7 @@ Let \(K\) have characteristic zero, and write the members of
    a^6\,b^{10}\,(a^2+3b^2)^{10}\,(5b^2-9a^2)^{22}.
   \]
 \end{enumerate}
-\end{proposition}
+\end{proposition}\uses{thm:pencil}\ReaderCites{PinardinZhang2025, CMTZ2025II, Macaulay1902}\ReaderPlate{3}\ReaderInteractive{pencil}
 
 The members \(c_S\pm\sqrt{-3}\,s\) are the cubic threefolds with
 \(5A_2\)-singularities of \cite[\S\S3.2, 7]{PinardinZhang2025} and
@@ -968,7 +974,7 @@ where \(C_2\) changes both signs.  In particular:
   \(T_{\mathrm{ch}}\) is also the set of the two idempotents \(P_{\pm r}(S)\)
   up to switching.
 \end{enumerate}
-\end{proposition}
+\end{proposition}\uses{thm:pencil, lem:triangle-cubic}
 
 \begin{proof}
 The form \(c_S\) depends only on \([S]\), and \(r\,c_S=(-r)\,c_{-S}\); so the
@@ -1000,7 +1006,7 @@ Fix \(\tau\in N\setminus G\), and for \(f\in\Pi_{\Kbar}\) write
   transitive on the four forms \(\pm h_r,\pm h_{-r}\) with stabilizer \(G\),
   and \((\tau,-1)\) is the involution \(f\mapsto-\tau f\) of~\textup{(ii)}.
 \end{enumerate}
-\end{corollary}
+\end{corollary}\uses{thm:pencil, lem:conference-pair}
 
 \begin{proof}
 All statements are read off from \(\tau s=s\), \(\tau c_S=-c_S\) and
@@ -1014,7 +1020,7 @@ root of \(5\); forgetting the chordal line leaves the two-element fibre
 Nothing here depends on the base field beyond the presence of \(\sqrt5\).
 
 \section{Reconstruction}
-\label{sec:reconstruction}
+\label{sec:reconstruction}\ReaderPartOf{thm:reconstruction}\ReaderFocus{thm:reconstruction}
 
 \begin{proof}[Proof of Theorem~\ref{thm:reconstruction}\textup{(a)}]
 A projective automorphism of \(X_c\) permutes its singular points, which are
@@ -1078,7 +1084,7 @@ The proof of~(c) uses only~(a) and the absolute irreducibility of \(A\); in
 particular it does not use the classification of finite subgroups of
 \(\PGL_2\).
 
-\subsection{Twelve points on the singular quartic}
+\subsection{Twelve points on the singular quartic}\label{subsec-5.1}
 
 The pencil cuts a distinguished set of twelve points on each singular
 quartic; over \(\mathbf C\) these are the orbits \(\Sigma_{12}\),
@@ -1094,7 +1100,7 @@ For \(w\in W_r\),
 \]
 where \(\rho=\prod_{\beta\ne\alpha}S_{\alpha\beta}=\pm1\) is the common value
 of the row products of \(S\).
-\end{lemma}
+\end{lemma}\uses{thm:frame-determinant, lem:conference-pair}
 
 \begin{proof}
 Let \(F_4\) and \(F_6\) be the differences of the two sides, with the term in
@@ -1157,7 +1163,7 @@ coordinate \(w_\omega=0\).
   only if \(K\) contains the fifth roots of unity.  If \(K=\F_q\), then
   \(R_r(\F_q)=Z_r(\F_q)\) if and only if \(q=11\).
 \end{enumerate}
-\end{proposition}
+\end{proposition}\uses{lem:sextic, thm:frame-determinant}
 
 \begin{proof}
 (i) By Lemma~\ref{lem:sextic}, on an isotropic \(w\) we have
@@ -1262,7 +1268,7 @@ icosahedral modules; statement~(ii) is then the known fact cited in the
 introduction \cite{Huck2009,BaakeGrimm2012}.  For other \(n\) the ring need
 not be a domain: \(n-1\) is a square for \(n=10\).
 
-\subsection{Order six: the binary module}
+\subsection{Order six: the binary module}\label{subsec-6.1}
 
 Return to \(\Omega\), \(G\), \(N\) and the conference matrix \(S\) of
 Section~\ref{sec:two-graphs}, and put
@@ -1293,7 +1299,7 @@ four by permutation of coordinates.
   split, \(H=[G,M]\), and \(H\) is the unique nonzero proper
   \(\F_4G\)-submodule of \(M\).
 \end{enumerate}
-\end{proposition}
+\end{proposition}\uses{prop:conference-saturation}
 
 \begin{proof}
 (i) We have \(2D_6^\vee=2\Z^\Omega+\Z\one\subset D_6\), so the image of
@@ -1313,6 +1319,7 @@ isomorphic, since an element of order five has traces \(\omega\) and
 \(H\otimes_{\F_2}\F_4\) is a sum of two nonisomorphic absolutely simple
 modules, and \(\End_{\F_2G}(H)=\F_4\).
 
+\ReaderScope{par:binary-homomorphism}{Invariance modulo the constant line}%
 (iii) Since \(H\) is simple and nontrivial, \(H^G=0\).  If \(M^G\ne0\), it
 is an \(\F_4\)-subspace meeting \(H\) trivially, so it maps onto the line
 \(M/H\) and contains an element of the coset of \(e_\alpha+D_6\), the class
@@ -1325,6 +1332,7 @@ shows \(M^G=0\).  A splitting would give a trivial submodule.  Because
 \(M/H\) is trivial, \([G,M]\subset H\), and \([G,M]\supset[G,H]=H\).  A
 submodule meeting \(H\) trivially embeds in \(M/H\), so is fixed by \(G\) and
 is zero; every nonzero submodule therefore contains \(H\).
+\ReaderScopeEnd %
 \end{proof}
 
 \begin{proposition}[The extension line]
@@ -1336,7 +1344,7 @@ For either natural module \(H\) of
 \]
 The three nonzero classes have isomorphic middle modules, and
 \(D_6^\vee/2D_6^\vee\) is that nonsplit module.
-\end{proposition}
+\end{proposition}\uses{prop:commutator-heart}\ReaderCites{Bleher2002}
 
 \begin{proof}
 Take
@@ -1381,7 +1389,7 @@ depend only on \((\Omega,G)\).  The map
 is a well-defined bijection.  It is equivariant for \(N/G\), acting on \(E\)
 by conjugation with permutation matrices; this action is the Frobenius
 automorphism of \(E\).
-\end{proposition}
+\end{proposition}\uses{prop:commutator-heart, prop:conference-saturation, lem:conference-pair}
 
 \begin{proof}
 The restriction of \(\bar\varphi_S\) to \(H\) commutes with \(G\) and
@@ -1435,53 +1443,7 @@ We close with four problems.
 \end{enumerate}
 
 \clearpage
-\section*{Clebsch: Rigidity from Sparse Shadows}
-
-\begin{center}
-\begin{tabular}{@{}r@{\hskip 1.4em}l@{}}
-{\scriptsize I}   & \href{https://github.com/tavisrudd/clebsch-rigidity}{From deep holes, a form arises;}\\
-{\scriptsize II}  & \href{https://github.com/tavisrudd/clebsch-factorization}{beneath it, paired chords turn true;}\\
-{\scriptsize III} & \href{https://github.com/tavisrudd/clebsch-passages}{through paired veils, the two sheets exchange;}\\
-{\scriptsize IV}  & \href{https://github.com/tavisrudd/q13-passant-code}{from bare, whispered words, a plane rises;}\\
-{\scriptsize V}   & \href{https://github.com/tavisrudd/chordal-conference-reconstruction}{\textbf{beneath one form, two shadows, a hidden twist between;}}\\
-{\scriptsize VI}  & \href{https://github.com/tavisrudd/icosahedral-cubic-pencil}{in one line of forms, every shadow comes to rest.}
-\end{tabular}
-\end{center}
-
-\begin{figure}[H]
-\centering
-\begin{tikzpicture}[x=1cm,y=1cm,
-  paper/.style={draw,rounded corners=1.5pt,fill=black!2,align=center,
-    font=\footnotesize,text width=30mm,inner sep=2.5pt,minimum height=9mm},
-  active/.style={paper,very thick,fill=black!12},
-  carrier/.style={draw,circle,align=center,font=\footnotesize,inner sep=1.5pt},
-  spoke/.style={font=\scriptsize,text=black!80,fill=white,inner sep=1pt,align=center}]
-\node[carrier] (c) at (0,0) {six points\\\(\Omega\), \(A_5\)};
-\node[paper] (p1) at (90:3.6) {\textbf{I}\\deep-hole conic\\over \(\F_{11}\)};
-\node[paper] (p2) at (30:4.0) {\textbf{II}\\matching cubic\\over \(\F_7,\F_{11}\)};
-\node[paper] (p3) at (-30:4.0) {\textbf{III}\\Hitchin cover\\conference cubic};
-\node[paper] (p4) at (-90:3.6) {\textbf{IV}\\conic of\\\(\mathrm{PG}(2,13)\)};
-\node[active] (p5) at (-150:4.0) {\textbf{V}\\chordal and\\conference cubics};
-\node[paper] (p6) at (150:4.0) {\textbf{VI}\\the pencil\\over \(X_0(3)\)};
-\draw[black!55] (c)--node[spoke]{\(z=0\)}(p1);
-\draw[black!55] (c)--node[spoke]{Klein mod \(11\)}(p2);
-\draw[black!55] (c)--node[spoke]{\(z=0\)}(p3);
-\draw[black!55,dashed] (c)--node[spoke]{sign torsor\\vs.\ \(\F_8\)}(p4);
-\draw[black!55] (c)--node[spoke]{\(z=5\)}(p5);
-\draw[black!55] (c)--node[spoke]{all \(z\); Fermat,\\Klein at CM}(p6);
-\end{tikzpicture}
-\caption{Programme map. The six papers around their common carrier, the six
-points of \(\PP^1(\F_5)\) with the action of \(A_5\); this paper is shaded.
-Each spoke names the member of the pencil of \(A_5\)-invariant cubic threefolds
-that the paper meets, by its coordinate \(z\) on the modular curve \(X_0(3)\)
-that parametrizes the pencil: \(z=0\) is the conference cubic, \(z=5\) the
-chordal pair, and the Fermat and Klein cubics lie at complex-multiplication
-points. Paper~II meets Klein's member through its reduction modulo a prime
-above \(11\). The dashed spoke marks Paper~IV, an independent branch: only the sign
-torsor and Paper~IV's \(\F_8\) Frobenius-orbit marking are compared. The
-diagram records shared objects, not proof dependencies.}
-\label{fig:programme-map}
-\end{figure}
+\input{clebsch-series-coda}
 
 The six papers are logically independent; the map records thematic
 relations, not proof dependencies.  No statement of the numbered sections
@@ -1517,7 +1479,9 @@ polarity from the minimum words of a binary conic code}
 \cite{RuddPassant2026}, is an independent branch.  Its residual marking is a
 choice among the three Frobenius-conjugate constituents of a simple binary
 module with commutant \(\F_8\), by the same descent that gives
+\ReaderScope{par:icosahedral-commutant}{The icosahedral commutant}%
 \(\End_{\F_2G}(H)=\F_4\) in
+\ReaderScopeEnd %
 Proposition~\ref{prop:commutator-heart}: a simple \(\F_qG\)-module that
 splits over the algebraic closure into \(k\) nonisomorphic Frobenius
 conjugates has commutant \(\F_{q^k}\).  The two examples share this

@@ -22,7 +22,7 @@ evidence:
 	$(PYTHON) verification/evidence/companion_placement.py --check
 	$(PYTHON) verification/generate_sparse_shadow_export.py --check verification/evidence/sparse_shadow_export.json
 
-manuscript: $(SOURCE)
+manuscript: $(SOURCE) clebsch-series-coda.tex
 	$(LATEXMK) $(LATEXMK_FLAGS) $(SOURCE)
 
 warnings: manuscript

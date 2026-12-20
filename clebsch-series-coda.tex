@@ -1,0 +1,55 @@
+% Generated from one source shared by the six papers of the Clebsch series. Do not edit this copy.
+\section*{Clebsch: Rigidity from Sparse Shadows}
+
+\begin{center}
+\begin{tabular}{@{}r@{\hskip 1.4em}l@{}}
+{\scriptsize I}   & \href{https://github.com/tavisrudd/clebsch-rigidity}{From deep holes, a form arises;}\\
+{\scriptsize II}  & \href{https://github.com/tavisrudd/clebsch-factorization}{beneath it, paired chords turn true;}\\
+{\scriptsize III} & \href{https://github.com/tavisrudd/clebsch-passages}{through paired veils, the two sheets exchange;}\\
+{\scriptsize IV}  & \href{https://github.com/tavisrudd/q13-passant-code}{from bare, whispered words, a plane rises;}\\
+{\scriptsize V}   & \href{https://github.com/tavisrudd/chordal-conference-reconstruction}{\textbf{beneath one form, two shadows, a hidden twist between;}}\\
+{\scriptsize VI}  & \href{https://github.com/tavisrudd/icosahedral-cubic-pencil}{in one line of forms, every shadow comes to rest.}
+\end{tabular}
+\end{center}
+
+\begin{figure}[H]
+\centering
+% Shared by the Clebsch series guide and its six papers. The only definition of the map; do not edit copies.
+% Needs tikz, xcolor, amsmath and hyperref. Colours and macros are local to the picture.
+\begin{tikzpicture}[scale=0.8,every node/.style={transform shape},x=1cm,y=1cm,
+  paper/.style={font=\fontsize{11}{13}\selectfont,align=center,inner sep=2pt,text=ink},
+  carrier/.style={circle,draw=blue,line width=.75pt,minimum size=25mm,inner sep=2pt,align=center},
+  spoke/.style={font=\fontsize{9.5}{11}\selectfont,align=center,text=muted,fill=white,inner sep=2pt},
+  relation/.style={draw=blue!70!ink,line width=.65pt},
+  active/.style={fill=blue!10,rounded corners=2pt,inner sep=4pt}]
+\definecolor{ink}{HTML}{282820}\definecolor{blue}{HTML}{254C87}
+\definecolor{red}{HTML}{AD3D28}\definecolor{muted}{HTML}{514F45}
+\def\sizeat#1#2{\fontsize{#1}{#2}\selectfont}
+\def\nodelabel#1#2#3{\href{https://github.com/tavisrudd/#3}{%
+  \tabular{@{}c@{}}{\sizeat{10}{12}\ttfamily\color{red}#1}\\[1.1mm]{\color{ink}#2}\endtabular}}
+\node[carrier] (c) at (0,0) {{\fontsize{19}{21}\selectfont $\Omega$}\\[.7mm] six points\\[-.1mm] $A_5$};
+\node[paper] (p1) at (0,4.5) {\nodelabel{I}{\shortstack{Deep-hole conic\\over $\mathbb F_{11}$}}{clebsch-rigidity}};
+\node[paper] (p2) at (5.05,2.45) {\nodelabel{II}{\shortstack{Matching cubic\\over $\mathbb F_7,\mathbb F_{11}$}}{clebsch-factorization}};
+\node[paper] (p3) at (5.05,-2.45) {\nodelabel{III}{\shortstack{Hitchin cover,\\conference cubic}}{clebsch-passages}};
+\node[paper] (p4) at (0,-4.5) {\nodelabel{IV}{\shortstack{Conic of\\$\operatorname{PG}(2,13)$}}{q13-passant-code}};
+\node[paper,active] (p5) at (-5.05,-2.45) {\nodelabel{V}{\shortstack{Chordal and\\conference cubics}}{chordal-conference-reconstruction}};
+\node[paper] (p6) at (-5.05,2.45) {\nodelabel{VI}{\shortstack{The pencil\\over $X_0(3)$}}{icosahedral-cubic-pencil}};
+\draw[relation] (c)--(p1) node[pos=.55,right=2pt,spoke] {$z=0$};
+\draw[relation] (c)--(p2) node[pos=.54,spoke] {Klein mod $11$};
+\draw[relation] (c)--(p3) node[pos=.56,spoke] {$z=0$};
+\draw[relation,dashed] (c)--(p4) node[pos=.52,right=2pt,spoke,align=left] {sign torsor\\vs. $\mathbb F_8$};
+\draw[relation] (c)--(p5) node[pos=.56,spoke] {$z=5$};
+\draw[relation] (c)--(p6) node[pos=.54,spoke] {all $z$; Fermat,\\Klein at CM};
+\end{tikzpicture}
+\caption{Programme map. The six papers around their common carrier, the six
+points of \(\mathbb{P}^1(\F_5)\) with the action of \(A_5\); this paper is shaded.
+Each spoke names the member of the pencil of \(A_5\)-invariant cubic threefolds
+that the paper meets, by its coordinate \(z\) on the modular curve \(X_0(3)\)
+that parametrizes the pencil: \(z=0\) is the conference cubic, \(z=5\) the
+chordal pair, and the Fermat and Klein cubics lie at complex-multiplication
+points. Paper~II meets Klein's member through its reduction modulo a prime
+above \(11\). The dashed spoke marks Paper~IV, an independent branch: only the sign
+torsor and Paper~IV's \(\F_8\) Frobenius-orbit marking are compared. The
+diagram records shared objects, not proof dependencies.}
+\label{fig:programme-map}
+\end{figure}

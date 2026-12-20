@@ -1,0 +1,1001 @@
+\ReaderSymbol{paper-start}{\Omega}
+  {Six labels}
+  {Transitive permutation set}
+  {The six labels are the points of $\mathbf P^1(\mathbf F_5)$, equivalently the six Sylow $5$-subgroups of $G$.}
+  {}
+  {sec:two-graphs}
+
+\ReaderSymbol{paper-start}{A}
+  {Augmentation module}
+  {Five-dimensional vector space}
+  {Vectors in $K^\Omega$ whose coordinates sum to zero form $A$.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{paper-start}{A_5}
+  {Icosahedral group}
+  {Alternating group of order 60}
+  {The paper uses its transitive action on six points.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{paper-start}{s}
+  {Segre cubic}
+  {Invariant cubic form}
+  {Sum the cubes of the six coordinates on $A$.}
+  {}
+  {thm:pencil}
+
+\ReaderSymbol{paper-start}{c}
+  {Triangle cubic}
+  {Signed sum over triples}
+  {The signed sum of square-free cubic monomials, with one term per unordered triple of labels, is denoted by $c_S$ once a conference matrix $S$ is chosen.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{paper-start}{S}
+  {Conference matrix}
+  {Symmetric six-by-six matrix}
+  {The diagonal vanishes, the other entries are signs and $S^2=5I$.}
+  {}
+  {sec:introduction}
+
+\ReaderUse{sec:introduction}{paper-start}{\Omega}
+
+\ReaderUse{sec:introduction}{paper-start}{A}
+
+\ReaderUse{sec:introduction}{paper-start}{A_5}
+
+\ReaderUse{sec:introduction}{paper-start}{s}
+
+\ReaderUse{sec:introduction}{paper-start}{S}
+
+\ReaderSymbol{sec:introduction}{G}
+  {Icosahedral symmetries}
+  {Transitive subgroup of the symmetric group}
+  {The action of $A_5$ on the six labels preserves the chosen conference two-graph.}
+  {}
+  {lem:conference-pair}
+
+\ReaderSymbol{sec:introduction}{N}
+  {Normalizer of the action}
+  {Group of order 120}
+  {The permutations preserving $G$ under conjugation form a copy of $S_5$.}
+  {}
+  {lem:conference-pair}
+
+\ReaderSymbol{sec:introduction}{K}
+  {Ground field}
+  {Field of characteristic prime to 30}
+  {The coefficients of the cubic forms lie in $K$.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{sec:introduction}{\Kbar}
+  {Algebraic closure}
+  {Extension of the ground field}
+  {Passing to this field lets us see both square roots of $5$ and all geometric singular points.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{sec:introduction}{\Pi}
+  {Icosahedral pencil}
+  {Two-dimensional space of forms}
+  {The vector space of $G$-invariant cubic forms on $A$ has basis $s,c_S$. Its projective points are the members of the pencil.}
+  {}
+  {thm:pencil}
+
+\ReaderSymbol{sec:introduction}{p_\omega}
+  {Frame point}
+  {Projective point}
+  {The vector $\mathbf 1-6e_\omega$ represents the node indexed by $\omega$.}
+  {}
+  {prop:conference-nodes}
+
+\ReaderSymbol{sec:introduction}{e_\omega}
+  {Coordinate vector}
+  {Standard basis element}
+  {Only coordinate $\omega$ is nonzero, with value one.}
+  {}
+  {sec:two-graphs}
+
+\ReaderSymbol{sec:introduction}{\one}
+  {Constant vector}
+  {All coordinates equal to one}
+  {Adding a multiple of this vector leaves the class modulo constants unchanged.}
+  {}
+  {sec:two-graphs}
+
+\ReaderSymbol{sec:introduction}{[S]}
+  {Conference two-graph}
+  {Switching class}
+  {Conjugating $S$ by diagonal sign matrices gives all representatives of this class.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{sec:introduction}{\sigma_S}
+  {Triple sign}
+  {Value in $\{1,-1\}$}
+  {Multiply the three matrix entries on the edges of a triangle.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{sec:introduction}{c_S}
+  {Conference cubic}
+  {Triangle form restricted to $A$}
+  {Restrict to $A$ the sum of square-free cubic monomials weighted by their triple signs, with one term per unordered triple of labels.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{sec:introduction}{\hat c_S}
+  {Ambient triangle cubic}
+  {Form in six variables}
+  {Sum one square-free cubic monomial per unordered triple of labels, weighted by its triple sign, on the full coordinate space before restricting to $A$.}
+  {}
+  {lem:triangle-cubic}
+
+\ReaderSymbol{sec:introduction}{\tau}
+  {Sign-reversing symmetry}
+  {Element of $N$ outside $G$}
+  {This permutation fixes $s$ and negates $c_S$.}
+  {}
+  {thm:pencil}
+
+\ReaderSymbol{sec:introduction}{r}
+  {Choice of square root}
+  {Element of the algebraic closure}
+  {Choose a root of $r^2=5$ to distinguish the two eigenspaces.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderSymbol{sec:introduction}{h_r}
+  {Chordal form}
+  {Member of the invariant pencil}
+  {For either root, $h_r=5s+3r c_S$ cuts out the secant variety of $R_r$.}
+  {}
+  {thm:pencil}
+\ReaderAlias{sec:introduction}{h_r}{h_{-r},h_{\pm r}}
+
+\ReaderSymbol{sec:introduction}{R_r}
+  {Singular quartic}
+  {Rational normal curve}
+  {Take the projective classes in $\mathbf P(A)$ of the coordinatewise squares of nonzero vectors in $W_r$ isotropic for the standard bilinear form.}
+  {}
+  {thm:frame-determinant}
+\ReaderAlias{sec:introduction}{R_r}{R_{-r}}
+
+\ReaderSymbol{sec:introduction}{P_r}
+  {Golden projector}
+  {Rank-three symmetric idempotent}
+  {The operator $(I+S/r)/2$ projects onto the eigenspace for $r$.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderSymbol{sec:introduction}{W_r}
+  {Conference eigenspace}
+  {Three-dimensional subspace}
+  {The image of $P_r$ consists of the vectors satisfying $Sw=rw$.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderSymbol{sec:introduction}{W_{-r}}
+  {Opposite eigenspace}
+  {Three-dimensional subspace}
+  {Here $S$ acts by $-r$.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderSymbol{sec:introduction}{v_\omega}
+  {Projected axis}
+  {Vector in $W_r$}
+  {Project the corresponding coordinate vector using $P_r$.}
+  {}
+  {thm:frame-determinant}
+\ReaderAlias{sec:introduction}{v_\omega}{v_\alpha,v_\beta,v_\gamma}
+
+\ReaderSymbol{sec:introduction}{v'_\omega}
+  {Opposite frame vector}
+  {Vector in the complementary eigenspace}
+  {Apply the complementary projector to the same coordinate vector.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderSymbol{sec:introduction}{X_r(x)}
+  {Frame operator}
+  {Self-adjoint endomorphism}
+  {Weight each rank-one tensor $v_\omega\otimes v_\omega$ by $x_\omega$ and sum.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderSymbol{sec:introduction}{M(x)}
+  {Cross frame}
+  {Map from $W_{-r}$ to $W_r$}
+  {Multiply a vector coordinatewise by $x$ and project onto $W_r$.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderSymbol{sec:introduction}{X_c}
+  {Conference threefold}
+  {Projective hypersurface}
+  {The zero locus of $c_S$ has six ordinary nodes forming a projective frame.}
+  {}
+  {thm:reconstruction}
+
+\ReaderSymbol{sec:introduction}{X_r}
+  {Chordal threefold}
+  {Projective hypersurface}
+  {The zero locus of $h_r$ is swept out by secants of $R_r$.}
+  {}
+  {thm:reconstruction}
+\ReaderAlias{sec:introduction}{X_r}{X_{-r}}
+
+\ReaderSymbol{sec:introduction}{G_\omega}
+  {Point stabilizer}
+  {Dihedral group of order ten}
+  {These are the elements of $G$ fixing label $\omega$.}
+  {}
+  {thm:reconstruction}
+
+\ReaderSymbol{sec:introduction}{c_S\pm\sqrt{-3}\,s}
+  {Two further singular members}
+  {Cubics in characteristic zero}
+  {Each has five singular points of type $A_2$.}
+  {}
+  {prop:singular-members}
+
+\ReaderSymbol{sec:introduction}{\F_4}
+  {Four-element field}
+  {Quadratic extension of the binary field}
+  {The field with four elements acts by scalars on the order-six binary module, with the reduced operator as a root of $t^2+t+1$.}
+  {}
+  {sec:lattice}
+
+\ReaderSymbol{sec:introduction}{x_\omega}
+  {Coordinate weight}
+  {Scalar indexed by a label}
+  {Each label contributes one coordinate to the vector $x$.}
+  {}
+  {sec:introduction}
+
+\ReaderSymbol{sec:introduction}{w_\omega}
+  {Eigenspace coordinate}
+  {Component of $w$}
+  {Pairing $w$ with the corresponding projected axis extracts this coordinate for $w$ in the chosen eigenspace.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderUse{sec:two-graphs}{paper-start}{\Omega}
+
+\ReaderUse{sec:two-graphs}{paper-start}{A}
+
+\ReaderUse{sec:two-graphs}{paper-start}{A_5}
+
+\ReaderUse{sec:two-graphs}{paper-start}{s}
+
+\ReaderUse{sec:two-graphs}{paper-start}{S}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{G}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{N}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{K}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{p_\omega}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{e_\omega}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{\one}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{[S]}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{\sigma_S}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{c_S}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{\hat c_S}
+
+\ReaderUse{sec:two-graphs}{sec:introduction}{G_\omega}
+
+\ReaderSymbol{sec:two-graphs}{D_x}
+  {Diagonal weights}
+  {Diagonal matrix}
+  {Its diagonal consists of the coordinates of $x$.}
+  {}
+  {sec:two-graphs}
+
+\ReaderSymbol{sec:two-graphs}{P_\pi}
+  {Permutation matrix}
+  {Linear action on coordinates}
+  {The basis vector at label $\omega$ is sent to the one at $\pi\omega$.}
+  {}
+  {sec:two-graphs}
+
+\ReaderSymbol{sec:two-graphs}{\chi}
+  {Quadratic character}
+  {Function on the five-element field}
+  {The quadratic character of the five-element field takes value $1$ on nonzero squares, $-1$ on nonsquares and $0$ at zero.}
+  {}
+  {sec:two-graphs}
+
+\ReaderSymbol{sec:two-graphs}{\chi_5}
+  {Augmentation character}
+  {Character of degree five}
+  {Subtract the trivial character from the six-point permutation character.}
+  {}
+  {sec:two-graphs}
+
+\ReaderSymbol{sec:two-graphs}{m(\alpha\beta)}
+  {Signed pair count}
+  {Integer}
+  {Sum the signs of all triples containing this pair.}
+  {}
+  {lem:aligned-four-sets}
+
+\ReaderSymbol{sec:two-graphs}{\tilde g}
+  {Signed lift}
+  {Signed permutation matrix}
+  {A lift of $g$ acts by permuting and changing signs of coordinate vectors and commutes with $S$.}
+  {}
+  {lem:conference-pair}
+
+\ReaderSymbol{sec:two-graphs}{\F_5}
+  {Five-element field}
+  {Label field}
+  {Its projective line supplies six labels for the action.}
+  {}
+  {sec:two-graphs}
+
+\ReaderUse{sec:golden}{paper-start}{\Omega}
+
+\ReaderUse{sec:golden}{paper-start}{A}
+
+\ReaderUse{sec:golden}{paper-start}{s}
+
+\ReaderUse{sec:golden}{paper-start}{S}
+
+\ReaderUse{sec:golden}{sec:introduction}{G}
+
+\ReaderUse{sec:golden}{sec:introduction}{\Kbar}
+
+\ReaderUse{sec:golden}{sec:introduction}{e_\omega}
+
+\ReaderUse{sec:golden}{sec:introduction}{\one}
+
+\ReaderUse{sec:golden}{sec:introduction}{\sigma_S}
+
+\ReaderUse{sec:golden}{sec:introduction}{c_S}
+
+\ReaderUse{sec:golden}{sec:introduction}{\hat c_S}
+
+\ReaderUse{sec:golden}{sec:introduction}{r}
+
+\ReaderUse{sec:golden}{sec:introduction}{h_r}
+
+\ReaderUse{sec:golden}{sec:introduction}{R_r}
+
+\ReaderUse{sec:golden}{sec:introduction}{P_r}
+
+\ReaderUse{sec:golden}{sec:introduction}{W_r}
+
+\ReaderUse{sec:golden}{sec:introduction}{W_{-r}}
+
+\ReaderUse{sec:golden}{sec:introduction}{v_\omega}
+
+\ReaderUse{sec:golden}{sec:introduction}{v'_\omega}
+
+\ReaderUse{sec:golden}{sec:introduction}{X_r(x)}
+
+\ReaderUse{sec:golden}{sec:introduction}{M(x)}
+
+\ReaderUse{sec:golden}{sec:two-graphs}{D_x}
+
+\ReaderSymbol{sec:golden}{P}
+  {Chosen projector}
+  {Linear endomorphism}
+  {This section abbreviates $P_r$ to $P$.}
+  {}
+  {sec:golden}
+
+\ReaderSymbol{sec:golden}{P'}
+  {Complementary projector}
+  {Linear endomorphism}
+  {The projector $I-P$ selects the other eigenspace.}
+  {}
+  {sec:golden}
+
+\ReaderSymbol{sec:golden}{W}
+  {Chosen image}
+  {Three-dimensional space}
+  {This is shorthand for $W_r$.}
+  {}
+  {sec:golden}
+
+\ReaderSymbol{sec:golden}{W'}
+  {Complementary image}
+  {Three-dimensional space}
+  {This is shorthand for $W_{-r}$.}
+  {}
+  {sec:golden}
+
+\ReaderSymbol{sec:golden}{P_T}
+  {Principal submatrix}
+  {Three-by-three Gram matrix}
+  {Keep the rows and columns of $P$ indexed by triple $T$.}
+  {}
+  {sec:golden}
+
+\ReaderSymbol{sec:golden}{\kappa_T}
+  {Cross determinant coefficient}
+  {Nonzero scalar}
+  {This coefficient multiplies the square-free monomial indexed by $T$ in $\det M(x)$.}
+  {}
+  {sec:golden}
+
+\ReaderSymbol{sec:golden}{V_T}
+  {Frame minor matrix}
+  {Three selected columns}
+  {Take the columns indexed by $T$ from the coordinate matrix of the projected frame.}
+  {}
+  {sec:golden}
+
+\ReaderUse{sec:golden}{sec:introduction}{x_\omega}
+
+\ReaderUse{sec:golden}{sec:introduction}{w_\omega}
+
+\ReaderSymbol{sec:golden}{P_{-r}}
+  {Complementary projector}
+  {Rank-three symmetric idempotent}
+  {Replace $r$ by its negative to obtain $(I-S/r)/2$.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderUse{sec:golden}{sec:two-graphs}{\tilde g}
+
+\ReaderUse{sec:pencil}{paper-start}{\Omega}
+
+\ReaderUse{sec:pencil}{paper-start}{A}
+
+\ReaderUse{sec:pencil}{paper-start}{s}
+
+\ReaderUse{sec:pencil}{paper-start}{S}
+
+\ReaderUse{sec:pencil}{sec:introduction}{G}
+
+\ReaderUse{sec:pencil}{sec:introduction}{N}
+
+\ReaderUse{sec:pencil}{sec:introduction}{K}
+
+\ReaderUse{sec:pencil}{sec:introduction}{\Kbar}
+
+\ReaderUse{sec:pencil}{sec:introduction}{\Pi}
+
+\ReaderUse{sec:pencil}{sec:introduction}{p_\omega}
+
+\ReaderUse{sec:pencil}{sec:introduction}{e_\omega}
+
+\ReaderUse{sec:pencil}{sec:introduction}{\one}
+
+\ReaderUse{sec:pencil}{sec:introduction}{[S]}
+
+\ReaderUse{sec:pencil}{sec:introduction}{c_S}
+
+\ReaderUse{sec:pencil}{sec:introduction}{\hat c_S}
+
+\ReaderUse{sec:pencil}{sec:introduction}{\tau}
+
+\ReaderUse{sec:pencil}{sec:introduction}{r}
+
+\ReaderUse{sec:pencil}{sec:introduction}{h_r}
+
+\ReaderUse{sec:pencil}{sec:introduction}{R_r}
+
+\ReaderUse{sec:pencil}{sec:introduction}{P_r}
+
+\ReaderUse{sec:pencil}{sec:introduction}{W_r}
+
+\ReaderUse{sec:pencil}{sec:introduction}{W_{-r}}
+
+\ReaderUse{sec:pencil}{sec:introduction}{v_\omega}
+
+\ReaderUse{sec:pencil}{sec:introduction}{v'_\omega}
+
+\ReaderUse{sec:pencil}{sec:introduction}{M(x)}
+
+\ReaderUse{sec:pencil}{sec:introduction}{c_S\pm\sqrt{-3}\,s}
+
+\ReaderUse{sec:pencil}{sec:two-graphs}{D_x}
+
+\ReaderUse{sec:pencil}{sec:two-graphs}{\chi_5}
+
+\ReaderUse{sec:pencil}{sec:golden}{W}
+
+\ReaderUse{sec:pencil}{sec:golden}{W'}
+
+\ReaderSymbol{sec:pencil}{\widetilde G}
+  {Binary icosahedral group}
+  {Central extension by signs}
+  {Lift the projective action on a singular quartic to the special linear group in dimension two.}
+  {}
+  {sec:pencil}
+
+\ReaderSymbol{sec:pencil}{T_5}
+  {Root choices}
+  {Two-element set}
+  {The two roots of $r^2=5$ carry the Galois action.}
+  {}
+  {prop:torsors}
+
+\ReaderSymbol{sec:pencil}{T_{\mathrm{conf}}}
+  {Two-graph choices}
+  {Two-element set}
+  {The two invariant switching classes are $[S]$ and $[-S]$.}
+  {}
+  {prop:torsors}
+
+\ReaderSymbol{sec:pencil}{T_{\mathrm{ch}}}
+  {Chordal choices}
+  {Two-element set}
+  {The set of chordal members of the invariant pencil. A root choice and a two-graph choice determine a member, with simultaneous reversal giving the same member.}
+  {}
+  {prop:torsors}
+
+\ReaderSymbol{sec:pencil}{C_2}
+  {Sign symmetry}
+  {Cyclic group of order two}
+  {The diagonal action reverses both the root and the triple signs.}
+  {}
+  {prop:torsors}
+
+\ReaderSymbol{sec:pencil}{L}
+  {Space of cross frames}
+  {Five-dimensional subspace}
+  {As $x$ varies modulo constants, the maps $M(x)$ fill this subspace of the maps from $W'$ to $W$.}
+  {}
+  {prop:conference-nodes}
+
+\ReaderSymbol{sec:pencil}{C}
+  {Cross frame kernel}
+  {Subspace of $W'$}
+  {A vector $b$ belongs to this kernel when $D_x b$ still lies in $W'$.}
+  {}
+  {prop:conference-nodes}
+
+\ReaderSymbol{sec:pencil}{u_\omega}
+  {Interpolation weight}
+  {Scalar in the distinct-coordinate case}
+  {When the coordinates of $x$ are distinct and $b$ has full support in the cross frame kernel, this weight is the reciprocal of $b_\omega^2\prod_{\eta\ne\omega}(x_\omega-x_\eta)$.}
+  {}
+  {prop:conference-nodes}
+
+\ReaderSymbol{sec:pencil}{U}
+  {Binary representation}
+  {Two-dimensional vector space}
+  {The binary icosahedral group acts faithfully here.}
+  {}
+  {sec:pencil}
+
+\ReaderSymbol{sec:pencil}{R}
+  {Candidate singular quartic}
+  {Rational normal curve}
+  {A prospective chordal member is singular along this curve.}
+  {}
+  {sec:pencil}
+
+\ReaderSymbol{sec:pencil}{f_1}
+  {Alternative pencil coordinates}
+  {Invariant cubic forms}
+  {In the chosen labelling the forms satisfy $s=-3(f_1+f_2)$ and $f_1-f_2=-c_S$.}
+  {}
+  {prop:singular-members}
+\ReaderAlias{sec:pencil}{f_1}{f_2}
+
+\ReaderUse{sec:pencil}{sec:introduction}{x_\omega}
+
+\ReaderUse{sec:pencil}{sec:introduction}{w_\omega}
+
+\ReaderUse{sec:reconstruction}{paper-start}{\Omega}
+
+\ReaderUse{sec:reconstruction}{paper-start}{A}
+
+\ReaderUse{sec:reconstruction}{paper-start}{s}
+
+\ReaderUse{sec:reconstruction}{paper-start}{S}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{G}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{N}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{\Kbar}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{\Pi}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{p_\omega}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{e_\omega}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{\one}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{[S]}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{c_S}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{\tau}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{r}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{h_r}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{R_r}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{W_r}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{X_c}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{X_r}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{G_\omega}
+
+\ReaderUse{sec:reconstruction}{sec:two-graphs}{P_\pi}
+
+\ReaderSymbol{sec:reconstruction}{\rho}
+  {Row product}
+  {Common sign}
+  {The product of the off-diagonal entries in any row of the six-point conference matrix $S$. This sign is independent of the row.}
+  {}
+  {lem:sextic}
+
+\ReaderSymbol{sec:reconstruction}{Z_r}
+  {Twelve marked points}
+  {Subset of the singular quartic}
+  {The subset of $R_r$ where some coordinate vanishes. Exactly one coordinate vanishes at each point, and each coordinate vanishes at two points of the set.}
+  {}
+  {prop:twelve-points}
+
+\ReaderSymbol{sec:reconstruction}{C_5}
+  {Marked point stabilizer}
+  {Cyclic group of order five}
+  {A Sylow $5$-subgroup fixes a pair of points on the quartic.}
+  {}
+  {prop:twelve-points}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{x_\omega}
+
+\ReaderUse{sec:reconstruction}{sec:introduction}{w_\omega}
+
+\ReaderUse{sec:lattice}{paper-start}{\Omega}
+
+\ReaderUse{sec:lattice}{sec:introduction}{G}
+
+\ReaderUse{sec:lattice}{sec:introduction}{N}
+
+\ReaderUse{sec:lattice}{sec:introduction}{\one}
+
+\ReaderUse{sec:lattice}{sec:introduction}{[S]}
+
+\ReaderUse{sec:lattice}{sec:pencil}{T_{\mathrm{conf}}}
+
+\ReaderSymbol{sec:lattice}{S}
+  {General conference matrix}
+  {Symmetric matrix of order $n$}
+  {In this section $S^2=(n-1)I$ with zero diagonal and signs elsewhere.}
+  {}
+  {sec:lattice}
+
+\ReaderSymbol{sec:lattice}{n}
+  {Conference order}
+  {Integer congruent to two modulo four}
+  {The order $n$ of the symmetric conference matrix is congruent to two modulo four and is also the lattice rank.}
+  {}
+  {sec:lattice}
+
+\ReaderSymbol{sec:lattice}{m}
+  {Quadratic coefficient}
+  {Integer}
+  {Set $m=(n-2)/4$ in the equation for the lattice operator.}
+  {}
+  {prop:conference-saturation}
+
+\ReaderSymbol{sec:lattice}{\varphi_S}
+  {Lattice operator}
+  {Rational endomorphism}
+  {The operator $(I+S)/2$ satisfies $\varphi_S^2-\varphi_S=mI$.}
+  {}
+  {prop:conference-saturation}
+
+\ReaderSymbol{sec:lattice}{D_n}
+  {Root lattice}
+  {Integral vectors of even coordinate sum}
+  {The lattice operator preserves this subgroup of the integer vectors.}
+  {}
+  {sec:lattice}
+\ReaderAlias{sec:lattice}{D_n}{D_6}
+
+\ReaderSymbol{sec:lattice}{D_n^\vee}
+  {Dual lattice}
+  {Integral and half-integral vectors}
+  {The dual of the even-sum integer lattice for the standard dot product, obtained by adjoining half the all-ones vector to the integer lattice.}
+  {}
+  {prop:conference-saturation}
+\ReaderAlias{sec:lattice}{D_n^\vee}{D_6^\vee}
+
+\ReaderUse{sec:lattice}{sec:introduction}{\F_4}
+
+\ReaderSymbol{sec:lattice}{\bar\varphi_S}
+  {Reduced operator}
+  {Action on the quotient modulo two}
+  {Reduce the lattice operator on the dual lattice modulo twice that lattice.}
+  {}
+  {prop:global-negation-frobenius}
+
+\ReaderSymbol{sec:lattice}{M}
+  {Binary module}
+  {Three-dimensional space over the four-element field}
+  {Reduce the dual lattice $D_6^\vee$ modulo twice itself.}
+  {}
+  {prop:commutator-heart}
+
+\ReaderSymbol{sec:lattice}{H}
+  {Permutation heart}
+  {Four-dimensional binary space}
+  {Take the even-weight vectors in six coordinates modulo the constant vector.}
+  {}
+  {prop:commutator-heart}
+
+\ReaderSymbol{sec:lattice}{M/H}
+  {Trivial quotient}
+  {One-dimensional space over the four-element field}
+  {The quotient identifies with $D_6^\vee/D_6$.}
+  {}
+  {prop:commutator-heart}
+
+\ReaderSymbol{sec:lattice}{E}
+  {Commuting field}
+  {Endomorphisms of the binary heart commuting with $G$}
+  {This field of four elements depends only on the permutation action.}
+  {}
+  {prop:global-negation-frobenius}
+
+\ReaderUse{sec:lattice}{sec:two-graphs}{\tilde g}
+
+\ReaderSymbol{sec:lattice}{\epsilon}
+  {Generator of the commuting field}
+  {Root of $x^2+x+1$}
+  {The restriction of $\bar\varphi_S$ to the binary heart, a generator of its commuting field and a root of $t^2+t+1$.}
+  {}
+  {prop:global-negation-frobenius}
+
+\ReaderSymbol{sec:conclusion}{S}
+  {Conference matrix at reduction}
+  {Six-by-six matrix}
+  {Reducing the identity $S^2=5I$ modulo five gives $S^2=0$.}
+  {}
+  {sec:conclusion}
+
+\ReaderSymbol{sec:conclusion}{q}
+  {Paley field size}
+  {Prime power}
+  {The proposed generalization uses the projective line with $q+1$ points.}
+  {}
+  {sec:conclusion}
+
+\ReaderSymbol{sec:conclusion}{p}
+  {Residual characteristic}
+  {Prime}
+  {The open problems ask which singular members persist modulo a prime.}
+  {}
+  {sec:conclusion}
+
+\ReaderUse{sec:verification}{paper-start}{s}
+
+\ReaderUse{sec:verification}{sec:introduction}{G}
+
+\ReaderUse{sec:verification}{sec:introduction}{\Pi}
+
+\ReaderUse{sec:verification}{sec:introduction}{c_S}
+
+\ReaderUse{sec:verification}{sec:introduction}{h_r}
+
+\ReaderUse{sec:verification}{sec:introduction}{c_S\pm\sqrt{-3}\,s}
+
+\ReaderUse{sec:verification}{sec:lattice}{M}
+
+% Series coda
+\ReaderUse{clebsch-rigidity-from-sparse-shadows}{paper-start}{A_5}
+\ReaderUse{clebsch-rigidity-from-sparse-shadows}{paper-start}{s}
+\ReaderUse{clebsch-rigidity-from-sparse-shadows}{paper-start}{S}
+\ReaderUse{clebsch-rigidity-from-sparse-shadows}{sec:introduction}{c_S}
+\ReaderUse{clebsch-rigidity-from-sparse-shadows}{sec:lattice}{H}
+
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{z}
+  {Pencil coordinate}
+  {Coordinate on a modular curve}
+  {Each value of $z$ names a member of the pencil of $A_5$-invariant cubic threefolds.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{X_0(3)}
+  {Parameter curve}
+  {Modular curve}
+  {This curve parametrizes the pencil of $A_5$-invariant cubic threefolds.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{\F_8}
+  {Commutant in Paper IV}
+  {Field with eight elements}
+  {It is the commutant of a simple binary module with three Frobenius-conjugate constituents.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{G}
+  {Group acting on a module}
+  {Group}
+  {In the general statement, $G$ acts on a simple module over $\F_q$.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{q}
+  {Size of the base field}
+  {Prime power}
+  {The simple module is defined over the field with $q$ elements.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+
+\ReaderSymbol{clebsch-rigidity-from-sparse-shadows}{k}
+  {Number of Frobenius conjugates}
+  {Positive integer}
+  {A simple module splits over the algebraic closure into $k$ nonisomorphic Frobenius conjugates.}
+  {}
+  {clebsch-rigidity-from-sparse-shadows}
+
+\ReaderSymbol{sec:two-graphs}{J}
+  {All-ones matrix}
+  {Square matrix}
+  {Every entry of $J$ is one. Its size is that of the square matrix in the formula.}
+  {}
+  {sec:two-graphs}
+
+\ReaderUse{sec:golden}{sec:two-graphs}{J}
+\ReaderUse{sec:pencil}{sec:two-graphs}{J}
+
+\ReaderSymbol{sec:introduction}{\one_I}
+  {Indicator vector}
+  {Vector indexed by $\Omega$}
+  {For a subset $I$ of $\Omega$, the vector has entry one at labels in $I$ and zero at all other labels.}
+  {}
+  {thm:pencil}
+
+\ReaderUse{sec:pencil}{sec:introduction}{\one_I}
+
+\ReaderSymbol{sec:golden}{V}
+  {Projected frame matrix}
+  {Matrix with six columns}
+  {The column indexed by $\omega$ is the coordinate column of the projected basis vector $v_\omega$ in $W$.}
+  {}
+  {sec:golden}
+
+\ReaderSymbol{sec:golden}{e_3}
+  {Third elementary symmetric polynomial}
+  {Cubic form}
+  {Sum the products of the three coordinates over all unordered triples of distinct labels in $\Omega$.}
+  {}
+  {sec:golden}
+
+\ReaderSymbol{par:aligned-overview}{S}
+  {Seidel matrix}
+  {Symmetric sign matrix with zero diagonal}
+  {Its order is arbitrary. The signs of its triples define the two-graph.}
+  {}
+  {lem:aligned-four-sets}
+
+\ReaderUse{subsec-2.2}{par:aligned-overview}{S}
+
+\ReaderSymbol{subsec-2.3}{S'}
+  {Comparison Seidel matrix}
+  {Symmetric sign matrix with zero diagonal}
+  {Its triangle cubic is compared with the conference triangle cubic.}
+  {}
+  {lem:triangle-cubic}
+
+\ReaderSymbol{par:golden-earlier-work}{\tau}
+  {Golden ratio}
+  {Quadratic integer}
+  {It generates the ring acting on the face-centred and body-centred icosahedral modules.}
+  {}
+  {subsec-1.4}
+
+\ReaderSymbol{subsec-1.4}{\Delta}
+  {Commuting operator of Rauschning and Slodowy}
+  {Endomorphism of the rational six-dimensional module}
+  {It commutes with the icosahedral action and squares to five times the identity.}
+  {}
+  {subsec-1.4}
+
+\ReaderSymbol{subsec-4.1}{K}
+  {Characteristic-zero ground field}
+  {Field of characteristic zero}
+  {The singular members in this subsection are determined over its algebraic closure.}
+  {}
+  {prop:singular-members}
+
+\ReaderSymbol{sec:golden}{\Gamma'}
+  {Gram matrix of the second eigenspace}
+  {Gram matrix}
+  {Its entries are the inner products of the chosen basis of the second eigenspace.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderSymbol{sec:golden}{\theta}
+  {Determinant ratio on the eigenspaces}
+  {Character of the icosahedral group}
+  {Its value is the determinant on the first eigenspace divided by the determinant on the second, using the same signed lift.}
+  {}
+  {thm:frame-determinant}
+
+\ReaderSymbol{sec:reconstruction}{\Gamma}
+  {Common stabilizer of the chordal cubics}
+  {Projective linear group of symmetries}
+  {Its elements preserve each chordal cubic.}
+  {}
+  {thm:reconstruction}
+
+\ReaderSymbol{sec:reconstruction}{\theta}
+  {Ratio of chordal cubic scalars}
+  {Character of the common stabilizer}
+  {A linear lift scales each chordal cubic. The ratio of those scalars is independent of the lift.}
+  {}
+  {thm:reconstruction}
+
+\ReaderUse{sec:golden}{sec:introduction}{K}
+
+\ReaderUse{subsec-5.1}{sec:introduction}{K}
+
+\ReaderSymbol{subsec-4.1}{\zeta_6}
+  {Primitive sixth root of unity}
+  {Root of unity}
+  {It occurs in the cited expression for a member with five $A_2$ singularities.}
+  {}
+  {prop:singular-members}
+
+\ReaderSymbol{subsec-5.1}{\zeta}
+  {Primitive fifth root of unity}
+  {Root of unity}
+  {It and its inverse are the eigenvalues of the signed lift on the plane in the sextic proof.}
+  {}
+  {lem:sextic}
+
+\ReaderSymbol{subsec-5.1}{F_4}
+  {Sextic-proof difference polynomials}
+  {Homogeneous forms of degrees four and six}
+  {Each is the difference between the two sides of its identity. The degree-six difference omits the term involving the product of the coordinates.}
+  {}
+  {lem:sextic}
+
+\ReaderAlias{subsec-5.1}{F_4}{F_6}
+
+\ReaderUse{subsec-5.1}{sec:two-graphs}{\tilde g}
+
+\ReaderSymbol{sec:lattice}{\nu_i}
+  {Negative entries in a row}
+  {Nonnegative integer}
+  {It counts the negative entries in the indicated row of the conference matrix.}
+  {}
+  {prop:conference-saturation}
+
+\ReaderSymbol{sec:lattice}{\tau}
+  {Golden ratio}
+  {Quadratic integer}
+  {It generates the quadratic ring in the order-six case.}
+  {}
+  {prop:conference-saturation}
+
+\ReaderUse{subsec-6.1}{sec:introduction}{\tau}
+
+\ReaderSymbol{par:binary-homomorphism}{\epsilon}
+  {Binary homomorphism recording the shift}
+  {Homomorphism to the two-element field}
+  {It records the change by the all-ones vector under the group action. The homomorphism is zero.}
+  {}
+  {prop:commutator-heart}
+
+\ReaderUse{par:icosahedral-commutant}{sec:introduction}{G}
