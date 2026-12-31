@@ -1,11 +1,12 @@
 export SOURCE_DATE_EPOCH = 1767225600
 export FORCE_SOURCE_DATE = 1
 
-TEXSHELL ?= nix develop .\#manuscript --command
+# toolchain/ holds only the flake files, so Nix does not copy the paper into its store.
+TEXSHELL ?= nix develop 'path:./toolchain\#manuscript' --command
 LATEXMK ?= $(TEXSHELL) latexmk
 LATEXMK_FLAGS ?= -xelatex -interaction=nonstopmode -halt-on-error
 # Python 3 and Singular from the flake pinned by flake.lock.
-PYTHON ?= nix develop .\#manuscript-cas --command python3
+PYTHON ?= nix develop 'path:./toolchain\#manuscript-cas' --command python3
 SOURCE := chordal_conference_reconstruction.tex
 
 .PHONY: all check evidence manuscript warnings clean distclean

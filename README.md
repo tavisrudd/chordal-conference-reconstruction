@@ -70,7 +70,7 @@ The pencil and its two chordal members are due to Pinardin and Zhang over ℂ; t
 | Six reduced nodes over 𝔽₁₁ by a Hilbert-function computation                                                   | cross-check by another method; not used by any proof                                      | `make check` |
 | Placement of the companion's matching-quotient cubic on a chordal line over 𝔽₁₁                                | trusted execution of the companion's stored code; supports the series-coda paragraph only | `make check` |
 
-From the paper directory, `make check` runs the evidence programs, then lints and builds the manuscript; Python 3.14.6, Singular 4.4.1 and TeX come from the paper's Nix flake, pinned by flake.lock, and the evidence programs take about one minute. Apart from the proposition on singular members in characteristic zero, no proof in the manuscript uses a computation. The verification guide states what each program replays.
+From the paper directory, `make check` runs the evidence programs, then lints and builds the manuscript; Python 3.14.6, Singular 4.4.1 and TeX come from the paper's Nix flake, pinned by toolchain/flake.lock, and the evidence programs take about one minute. Apart from the proposition on singular members in characteristic zero, no proof in the manuscript uses a computation. The verification guide states what each program replays.
 
 ## Clebsch: Rigidity from Sparse Shadows
 

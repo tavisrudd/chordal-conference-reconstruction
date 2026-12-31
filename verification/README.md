@@ -15,7 +15,7 @@ From the paper directory (the root of the standalone repository), run
 It runs the six programs of the `evidence` target, then lints and builds the
 manuscript, and fails on any LaTeX warning. The Makefile takes Python and
 Singular from the `manuscript-cas` shell of the paper's flake, pinned by
-flake.lock: Python 3.14.6 and Singular 4.4.1. The programs use exact
+toolchain/flake.lock: Python 3.14.6 and Singular 4.4.1. The programs use exact
 arithmetic and only the Python standard library; Singular runs only the
 script evidence/singular_members.sing. The evidence target takes about one
 minute on one core, most of it the modular resultant. The accepted terminal

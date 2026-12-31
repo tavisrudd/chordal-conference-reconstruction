@@ -198,7 +198,7 @@ def singular_script() -> str:
 def run_singular() -> dict[str, object]:
     exe = shutil.which("Singular")
     if exe is None:
-        sys.exit("Singular not found on PATH; use nix develop .#manuscript-cas")
+        sys.exit("Singular not found on PATH; use nix develop path:./toolchain#manuscript-cas")
     out = subprocess.run([exe, "-q", "--no-rc", str(SING)], capture_output=True, text=True,
                          check=True).stdout
     if "ERROR" in out or "?" in out:
